@@ -1,0 +1,9 @@
+# MCP config files with real credentials — never commit these
+mcp/**/config.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
