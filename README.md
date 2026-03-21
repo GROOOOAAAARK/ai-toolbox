@@ -8,6 +8,7 @@ A curated collection of MCP server configurations and AI skills to help develope
 |---|---|---|
 | MCP Configs | [`mcp/`](./mcp/) | Ready-to-use MCP server config templates for popular tools |
 | Skills | [`skills/`](./skills/) | LLM-agnostic skill files that improve AI performance on specific tasks |
+| Souls | [`souls/`](./souls/) | Full agent personas with personality, identity, and operational skills |
 
 ---
 
@@ -40,3 +41,24 @@ cp config.template.json config.json
 Skills follow the [Agent Skills standard](https://agentskills.io) — each skill is a folder containing a `SKILL.md` file with YAML frontmatter and instructions. Skills are LLM-agnostic and platform-agnostic.
 
 Compatible with: **Claude Code**, **Claude.ai**, **Cursor**, and any platform supporting the Agent Skills format.
+
+## Souls
+
+Agent personas built on the OpenClaw / NemoClaw layered prompt architecture. Each soul is a folder containing a `SOUL.md` (persona), `IDENTITY.md` (capabilities), and `SKILL.md` (operational workflow).
+
+Compatible with: **Claude Code**, **Claude.ai**, **Cursor**, **OpenClaw**, and any platform supporting system prompt injection.
+
+> [`souls/`](./souls/)
+
+| Soul | Folder | Purpose |
+|---|---|---|
+| Nutritionist | [`souls/nutritionist/`](./souls/nutritionist/) | Balanced meal plans with macro/micro nutrient safety |
+
+---
+
+## Contributing
+
+1. **New MCP**: create a folder under `mcp/`, add a `README.md` and a `config.template.json`.
+2. **New skill**: create a folder under the relevant capability in `skills/`, add a `SKILL.md` (with YAML frontmatter) and a `README.md`.
+3. **New soul**: create a folder under `souls/`, add a `SOUL.md`, `IDENTITY.md`, `SKILL.md`, and `README.md`.
+4. Never commit `config.json` files — they contain secrets.
