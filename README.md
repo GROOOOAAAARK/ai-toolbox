@@ -42,6 +42,14 @@ Skills follow the [Agent Skills standard](https://agentskills.io) — each skill
 
 Compatible with: **Claude Code**, **Claude.ai**, **Cursor**, and any platform supporting the Agent Skills format.
 
+### Coding
+
+> [`skills/coding/`](./skills/coding/)
+
+| Skill | Folder | Purpose |
+|---|---|---|
+| Review Guide | [`skills/coding/review-guide/`](./skills/coding/review-guide/) | Generate a structured PR/MR review guide with diagrams and optimal review order |
+
 ## Souls
 
 Agent personas built on the OpenClaw / NemoClaw layered prompt architecture. Each soul is a folder containing a `SOUL.md` (persona), `IDENTITY.md` (capabilities), and `SKILL.md` (operational workflow).
