@@ -48,6 +48,7 @@ Compatible with: **Claude Code**, **Claude.ai**, **Cursor**, and any platform su
 
 | Skill | Folder | Purpose |
 |---|---|---|
+| Caveman | [`skills/global/caveman/`](./skills/global/caveman/) | Ultra-compressed communication mode — cuts ~75% token usage while keeping full technical accuracy |
 | Grill Me | [`skills/global/grill-me/`](./skills/global/grill-me/) | Stress-test a plan or design through relentless interviewing |
 
 ### Coding
