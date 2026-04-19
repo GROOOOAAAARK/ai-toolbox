@@ -7,3 +7,7 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+.cursor
+zig-out
+zig-pkg
+.zig-cache
