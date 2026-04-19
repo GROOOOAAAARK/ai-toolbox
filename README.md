@@ -42,6 +42,14 @@ Skills follow the [Agent Skills standard](https://agentskills.io) — each skill
 
 Compatible with: **Claude Code**, **Claude.ai**, **Cursor**, and any platform supporting the Agent Skills format.
 
+### Global
+
+> [`skills/global/`](./skills/global/)
+
+| Skill | Folder | Purpose |
+|---|---|---|
+| Grill Me | [`skills/global/grill-me/`](./skills/global/grill-me/) | Stress-test a plan or design through relentless interviewing |
+
 ### Coding
 
 > [`skills/coding/`](./skills/coding/)
