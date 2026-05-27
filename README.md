@@ -59,6 +59,7 @@ Compatible with: **Claude Code**, **Claude.ai**, **Cursor**, and any platform su
 |---|---|---|
 | Review Guide | [`skills/coding/review-guide/`](./skills/coding/review-guide/) | Generate a structured PR/MR review guide with diagrams and optimal review order |
 | Commit Emoji Message | [`skills/coding/commit-emoji-message/`](./skills/coding/commit-emoji-message/) | Generate atomic commit messages with emojis selected from the zig-commit-emoji CLI |
+| Commit Conventional | [`skills/coding/commit-conventional/`](./skills/coding/commit-conventional/) | Generate conventional commit messages following the Conventional Commits 1.0 specification |
 
 ## Souls
 
