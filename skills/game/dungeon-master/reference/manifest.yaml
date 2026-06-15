@@ -1,0 +1,63 @@
+default: dnd-srd-5.2.1
+
+references:
+  dnd-srd-5.2.1:
+    path: reference/dnd-srd-5.2.1
+    title: "D&D 5e SRD 5.2.1"
+    version: "5.2.1"
+    license: CC-BY-4.0
+    source: https://www.dndbeyond.com/srd
+    submodule: git@github.com:downfallx/dnd-5e-srd-markdown.git
+    index: index/dnd-srd-5.2.1.json
+    attribution_file: ATTRIBUTION.md
+    files:
+      character-creation: character-creation.md
+      character-origins: character-origins.md
+      classes: classes.md
+      equipment: equipment.md
+      feats: feats.md
+      spells: spells.md
+      magic-items: magic-items.md
+      playing-the-game: playing-the-game.md
+      gameplay-toolbox: gameplay-toolbox.md
+      monsters: monsters.md
+      monsters-az: monsters-A-Z.md
+      animals: animals.md
+      rules-glossary: rules-glossary.md
+    lookup_types:
+      monster:
+        files: [monsters-az, animals]
+        heading_level: 3
+      spell:
+        files: [spells]
+        heading_level: 4
+      item:
+        files: [magic-items, equipment]
+        heading_level: 3
+      gear:
+        files: [equipment]
+        heading_level: 3
+      condition:
+        files: [rules-glossary]
+        heading_level: 4
+      rule:
+        files: [rules-glossary, playing-the-game, gameplay-toolbox]
+        heading_level: 4
+        heading_level_overrides:
+          playing-the-game: 2
+          gameplay-toolbox: 2
+      class:
+        files: [classes]
+        heading_level: 2
+      feat:
+        files: [feats]
+        heading_level: 3
+      origin:
+        files: [character-origins]
+        heading_level: 3
+      background:
+        files: [character-origins]
+        heading_level: 3
+      species:
+        files: [character-origins]
+        heading_level: 3

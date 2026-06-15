@@ -1,0 +1,3 @@
+[submodule "skills/game/dungeon-master/reference/dnd-srd-5.2.1"]
+	path = skills/game/dungeon-master/reference/dnd-srd-5.2.1
+	url = git@github.com:downfallx/dnd-5e-srd-markdown.git
