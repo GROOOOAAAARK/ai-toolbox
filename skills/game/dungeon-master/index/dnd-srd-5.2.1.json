@@ -1,0 +1,5665 @@
+{
+  "aboleth": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Aboleth",
+    "line": 5,
+    "heading_level": 3
+  },
+  "air elemental": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Air Elemental",
+    "line": 108,
+    "heading_level": 3
+  },
+  "animated armor": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Animated Armor",
+    "line": 189,
+    "heading_level": 3
+  },
+  "animated flying sword": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Animated Flying Sword",
+    "line": 259,
+    "heading_level": 3
+  },
+  "animated rug of smothering": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Animated Rug of Smothering",
+    "line": 327,
+    "heading_level": 3
+  },
+  "ankheg": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ankheg",
+    "line": 398,
+    "heading_level": 3
+  },
+  "assassin": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Assassin",
+    "line": 475,
+    "heading_level": 3
+  },
+  "awakened shrub": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Awakened Shrub",
+    "line": 563,
+    "heading_level": 3
+  },
+  "awakened tree": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Awakened Tree",
+    "line": 632,
+    "heading_level": 3
+  },
+  "axe beak": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Axe Beak",
+    "line": 703,
+    "heading_level": 3
+  },
+  "azer sentinel": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Azer Sentinel",
+    "line": 772,
+    "heading_level": 3
+  },
+  "balor": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Balor",
+    "line": 850,
+    "heading_level": 3
+  },
+  "bandit": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Bandit",
+    "line": 944,
+    "heading_level": 3
+  },
+  "bandit captain": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Bandit Captain",
+    "line": 1014,
+    "heading_level": 3
+  },
+  "barbed devil": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Barbed Devil",
+    "line": 1095,
+    "heading_level": 3
+  },
+  "basilisk": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Basilisk",
+    "line": 1183,
+    "heading_level": 3
+  },
+  "bearded devil": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Bearded Devil",
+    "line": 1258,
+    "heading_level": 3
+  },
+  "behir": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Behir",
+    "line": 1339,
+    "heading_level": 3
+  },
+  "berserker": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Berserker",
+    "line": 1423,
+    "heading_level": 3
+  },
+  "black dragon wyrmling": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Black Dragon Wyrmling",
+    "line": 1499,
+    "heading_level": 3
+  },
+  "young black dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Young Black Dragon",
+    "line": 1578,
+    "heading_level": 3
+  },
+  "adult black dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Adult Black Dragon",
+    "line": 1657,
+    "heading_level": 3
+  },
+  "ancient black dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ancient Black Dragon",
+    "line": 1754,
+    "heading_level": 3
+  },
+  "black pudding": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Black Pudding",
+    "line": 1853,
+    "heading_level": 3
+  },
+  "blink dog": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Blink Dog",
+    "line": 1940,
+    "heading_level": 3
+  },
+  "blue dragon wyrmling": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Blue Dragon Wyrmling",
+    "line": 2016,
+    "heading_level": 3
+  },
+  "young blue dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Young Blue Dragon",
+    "line": 2089,
+    "heading_level": 3
+  },
+  "adult blue dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Adult Blue Dragon",
+    "line": 2162,
+    "heading_level": 3
+  },
+  "ancient blue dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ancient Blue Dragon",
+    "line": 2257,
+    "heading_level": 3
+  },
+  "bone devil": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Bone Devil",
+    "line": 2354,
+    "heading_level": 3
+  },
+  "brass dragon wyrmling": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Brass Dragon Wyrmling",
+    "line": 2438,
+    "heading_level": 3
+  },
+  "young brass dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Young Brass Dragon",
+    "line": 2511,
+    "heading_level": 3
+  },
+  "adult brass dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Adult Brass Dragon",
+    "line": 2586,
+    "heading_level": 3
+  },
+  "ancient brass dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ancient Brass Dragon",
+    "line": 2683,
+    "heading_level": 3
+  },
+  "bronze dragon wyrmling": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Bronze Dragon Wyrmling",
+    "line": 2782,
+    "heading_level": 3
+  },
+  "young bronze dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Young Bronze Dragon",
+    "line": 2863,
+    "heading_level": 3
+  },
+  "adult bronze dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Adult Bronze Dragon",
+    "line": 2944,
+    "heading_level": 3
+  },
+  "ancient bronze dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ancient Bronze Dragon",
+    "line": 3044,
+    "heading_level": 3
+  },
+  "bugbear stalker": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Bugbear Stalker",
+    "line": 3145,
+    "heading_level": 3
+  },
+  "bugbear warrior": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Bugbear Warrior",
+    "line": 3230,
+    "heading_level": 3
+  },
+  "bulette": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Bulette",
+    "line": 3309,
+    "heading_level": 3
+  },
+  "centaur trooper": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Centaur Trooper",
+    "line": 3389,
+    "heading_level": 3
+  },
+  "chain devil": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Chain Devil",
+    "line": 3470,
+    "heading_level": 3
+  },
+  "chimera": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Chimera",
+    "line": 3559,
+    "heading_level": 3
+  },
+  "chuul": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Chuul",
+    "line": 3637,
+    "heading_level": 3
+  },
+  "clay golem": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Clay Golem",
+    "line": 3720,
+    "heading_level": 3
+  },
+  "cloaker": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Cloaker",
+    "line": 3811,
+    "heading_level": 3
+  },
+  "cloud giant": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Cloud Giant",
+    "line": 3901,
+    "heading_level": 3
+  },
+  "cockatrice": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Cockatrice",
+    "line": 3985,
+    "heading_level": 3
+  },
+  "commoner": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Commoner",
+    "line": 4055,
+    "heading_level": 3
+  },
+  "copper dragon wyrmling": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Copper Dragon Wyrmling",
+    "line": 4131,
+    "heading_level": 3
+  },
+  "young copper dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Young Copper Dragon",
+    "line": 4204,
+    "heading_level": 3
+  },
+  "adult copper dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Adult Copper Dragon",
+    "line": 4279,
+    "heading_level": 3
+  },
+  "ancient copper dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ancient Copper Dragon",
+    "line": 4376,
+    "heading_level": 3
+  },
+  "couatl": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Couatl",
+    "line": 4475,
+    "heading_level": 3
+  },
+  "swarm of crawling claws": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Swarm of Crawling Claws",
+    "line": 4564,
+    "heading_level": 3
+  },
+  "cultist": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Cultist",
+    "line": 4641,
+    "heading_level": 3
+  },
+  "cultist fanatic": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Cultist Fanatic",
+    "line": 4710,
+    "heading_level": 3
+  },
+  "darkmantle": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Darkmantle",
+    "line": 4792,
+    "heading_level": 3
+  },
+  "death dog": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Death Dog",
+    "line": 4866,
+    "heading_level": 3
+  },
+  "deva": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Deva",
+    "line": 4939,
+    "heading_level": 3
+  },
+  "djinni": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Djinni",
+    "line": 5031,
+    "heading_level": 3
+  },
+  "doppelganger": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Doppelganger",
+    "line": 5123,
+    "heading_level": 3
+  },
+  "dragon turtle": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Dragon Turtle",
+    "line": 5206,
+    "heading_level": 3
+  },
+  "dretch": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Dretch",
+    "line": 5288,
+    "heading_level": 3
+  },
+  "drider": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Drider",
+    "line": 5361,
+    "heading_level": 3
+  },
+  "druid": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Druid",
+    "line": 5451,
+    "heading_level": 3
+  },
+  "dryad": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Dryad",
+    "line": 5531,
+    "heading_level": 3
+  },
+  "earth elemental": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Earth Elemental",
+    "line": 5623,
+    "heading_level": 3
+  },
+  "efreeti": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Efreeti",
+    "line": 5706,
+    "heading_level": 3
+  },
+  "erinyes": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Erinyes",
+    "line": 5794,
+    "heading_level": 3
+  },
+  "ettercap": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ettercap",
+    "line": 5886,
+    "heading_level": 3
+  },
+  "ettin": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ettin",
+    "line": 5976,
+    "heading_level": 3
+  },
+  "fire elemental": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Fire Elemental",
+    "line": 6052,
+    "heading_level": 3
+  },
+  "fire giant": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Fire Giant",
+    "line": 6137,
+    "heading_level": 3
+  },
+  "flesh golem": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Flesh Golem",
+    "line": 6212,
+    "heading_level": 3
+  },
+  "frost giant": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Frost Giant",
+    "line": 6299,
+    "heading_level": 3
+  },
+  "shrieker fungus": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Shrieker Fungus",
+    "line": 6380,
+    "heading_level": 3
+  },
+  "violet fungus": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Violet Fungus",
+    "line": 6448,
+    "heading_level": 3
+  },
+  "gargoyle": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Gargoyle",
+    "line": 6520,
+    "heading_level": 3
+  },
+  "gelatinous cube": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Gelatinous Cube",
+    "line": 6599,
+    "heading_level": 3
+  },
+  "ghast": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ghast",
+    "line": 6681,
+    "heading_level": 3
+  },
+  "ghost": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ghost",
+    "line": 6760,
+    "heading_level": 3
+  },
+  "ghoul": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ghoul",
+    "line": 6849,
+    "heading_level": 3
+  },
+  "gibbering mouther": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Gibbering Mouther",
+    "line": 6923,
+    "heading_level": 3
+  },
+  "glabrezu": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Glabrezu",
+    "line": 7006,
+    "heading_level": 3
+  },
+  "gladiator": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Gladiator",
+    "line": 7094,
+    "heading_level": 3
+  },
+  "gnoll warrior": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Gnoll Warrior",
+    "line": 7175,
+    "heading_level": 3
+  },
+  "goblin minion": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Goblin Minion",
+    "line": 7252,
+    "heading_level": 3
+  },
+  "goblin warrior": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Goblin Warrior",
+    "line": 7327,
+    "heading_level": 3
+  },
+  "goblin boss": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Goblin Boss",
+    "line": 7404,
+    "heading_level": 3
+  },
+  "gold dragon wyrmling": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Gold Dragon Wyrmling",
+    "line": 7491,
+    "heading_level": 3
+  },
+  "young gold dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Young Gold Dragon",
+    "line": 7572,
+    "heading_level": 3
+  },
+  "adult gold dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Adult Gold Dragon",
+    "line": 7653,
+    "heading_level": 3
+  },
+  "ancient gold dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ancient Gold Dragon",
+    "line": 7752,
+    "heading_level": 3
+  },
+  "gorgon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Gorgon",
+    "line": 7853,
+    "heading_level": 3
+  },
+  "gray ooze": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Gray Ooze",
+    "line": 7932,
+    "heading_level": 3
+  },
+  "green dragon wyrmling": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Green Dragon Wyrmling",
+    "line": 8013,
+    "heading_level": 3
+  },
+  "young green dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Young Green Dragon",
+    "line": 8092,
+    "heading_level": 3
+  },
+  "adult green dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Adult Green Dragon",
+    "line": 8171,
+    "heading_level": 3
+  },
+  "ancient green dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ancient Green Dragon",
+    "line": 8268,
+    "heading_level": 3
+  },
+  "green hag": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Green Hag",
+    "line": 8367,
+    "heading_level": 3
+  },
+  "grick": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Grick",
+    "line": 8452,
+    "heading_level": 3
+  },
+  "griffon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Griffon",
+    "line": 8526,
+    "heading_level": 3
+  },
+  "grimlock": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Grimlock",
+    "line": 8598,
+    "heading_level": 3
+  },
+  "guardian naga": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Guardian Naga",
+    "line": 8668,
+    "heading_level": 3
+  },
+  "guard": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Guard",
+    "line": 8753,
+    "heading_level": 3
+  },
+  "guard captain": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Guard Captain",
+    "line": 8822,
+    "heading_level": 3
+  },
+  "half dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Half-Dragon",
+    "line": 8897,
+    "heading_level": 3
+  },
+  "harpy": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Harpy",
+    "line": 8984,
+    "heading_level": 3
+  },
+  "hell hound": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Hell Hound",
+    "line": 9055,
+    "heading_level": 3
+  },
+  "hezrou": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Hezrou",
+    "line": 9136,
+    "heading_level": 3
+  },
+  "hill giant": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Hill Giant",
+    "line": 9225,
+    "heading_level": 3
+  },
+  "hippogriff": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Hippogriff",
+    "line": 9299,
+    "heading_level": 3
+  },
+  "hobgoblin warrior": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Hobgoblin Warrior",
+    "line": 9377,
+    "heading_level": 3
+  },
+  "hobgoblin captain": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Hobgoblin Captain",
+    "line": 9453,
+    "heading_level": 3
+  },
+  "homunculus": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Homunculus",
+    "line": 9533,
+    "heading_level": 3
+  },
+  "horned devil": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Horned Devil",
+    "line": 9609,
+    "heading_level": 3
+  },
+  "hydra": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Hydra",
+    "line": 9694,
+    "heading_level": 3
+  },
+  "ice devil": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ice Devil",
+    "line": 9777,
+    "heading_level": 3
+  },
+  "imp": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Imp",
+    "line": 9862,
+    "heading_level": 3
+  },
+  "incubus": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Incubus",
+    "line": 9944,
+    "heading_level": 3
+  },
+  "invisible stalker": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Invisible Stalker",
+    "line": 10033,
+    "heading_level": 3
+  },
+  "iron golem": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Iron Golem",
+    "line": 10117,
+    "heading_level": 3
+  },
+  "knight": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Knight",
+    "line": 10203,
+    "heading_level": 3
+  },
+  "kobold warrior": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Kobold Warrior",
+    "line": 10284,
+    "heading_level": 3
+  },
+  "kraken": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Kraken",
+    "line": 10362,
+    "heading_level": 3
+  },
+  "lamia": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Lamia",
+    "line": 10462,
+    "heading_level": 3
+  },
+  "lemure": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Lemure",
+    "line": 10546,
+    "heading_level": 3
+  },
+  "lich": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Lich",
+    "line": 10623,
+    "heading_level": 3
+  },
+  "mage": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Mage",
+    "line": 10731,
+    "heading_level": 3
+  },
+  "archmage": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Archmage",
+    "line": 10819,
+    "heading_level": 3
+  },
+  "magmin": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Magmin",
+    "line": 10916,
+    "heading_level": 3
+  },
+  "manticore": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Manticore",
+    "line": 10998,
+    "heading_level": 3
+  },
+  "marilith": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Marilith",
+    "line": 11071,
+    "heading_level": 3
+  },
+  "medusa": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Medusa",
+    "line": 11169,
+    "heading_level": 3
+  },
+  "dust mephit": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Dust Mephit",
+    "line": 11247,
+    "heading_level": 3
+  },
+  "ice mephit": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ice Mephit",
+    "line": 11327,
+    "heading_level": 3
+  },
+  "magma mephit": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Magma Mephit",
+    "line": 11407,
+    "heading_level": 3
+  },
+  "steam mephit": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Steam Mephit",
+    "line": 11485,
+    "heading_level": 3
+  },
+  "merfolk skirmisher": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Merfolk Skirmisher",
+    "line": 11566,
+    "heading_level": 3
+  },
+  "merrow": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Merrow",
+    "line": 11641,
+    "heading_level": 3
+  },
+  "mimic": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Mimic",
+    "line": 11722,
+    "heading_level": 3
+  },
+  "minotaur of baphomet": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Minotaur of Baphomet",
+    "line": 11807,
+    "heading_level": 3
+  },
+  "mummy": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Mummy",
+    "line": 11879,
+    "heading_level": 3
+  },
+  "mummy lord": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Mummy Lord",
+    "line": 11952,
+    "heading_level": 3
+  },
+  "nalfeshnee": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Nalfeshnee",
+    "line": 12062,
+    "heading_level": 3
+  },
+  "night hag": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Night Hag",
+    "line": 12158,
+    "heading_level": 3
+  },
+  "nightmare": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Nightmare",
+    "line": 12256,
+    "heading_level": 3
+  },
+  "noble": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Noble",
+    "line": 12336,
+    "heading_level": 3
+  },
+  "ochre jelly": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ochre Jelly",
+    "line": 12413,
+    "heading_level": 3
+  },
+  "ogre": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ogre",
+    "line": 12498,
+    "heading_level": 3
+  },
+  "oni": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Oni",
+    "line": 12570,
+    "heading_level": 3
+  },
+  "otyugh": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Otyugh",
+    "line": 12662,
+    "heading_level": 3
+  },
+  "owlbear": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Owlbear",
+    "line": 12737,
+    "heading_level": 3
+  },
+  "pegasus": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Pegasus",
+    "line": 12809,
+    "heading_level": 3
+  },
+  "phase spider": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Phase Spider",
+    "line": 12879,
+    "heading_level": 3
+  },
+  "pirate": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Pirate",
+    "line": 12967,
+    "heading_level": 3
+  },
+  "pirate captain": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Pirate Captain",
+    "line": 13039,
+    "heading_level": 3
+  },
+  "pit fiend": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Pit Fiend",
+    "line": 13126,
+    "heading_level": 3
+  },
+  "planetar": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Planetar",
+    "line": 13218,
+    "heading_level": 3
+  },
+  "priest acolyte": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Priest Acolyte",
+    "line": 13314,
+    "heading_level": 3
+  },
+  "priest": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Priest",
+    "line": 13394,
+    "heading_level": 3
+  },
+  "pseudodragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Pseudodragon",
+    "line": 13479,
+    "heading_level": 3
+  },
+  "purple worm": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Purple Worm",
+    "line": 13559,
+    "heading_level": 3
+  },
+  "quasit": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Quasit",
+    "line": 13645,
+    "heading_level": 3
+  },
+  "rakshasa": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Rakshasa",
+    "line": 13729,
+    "heading_level": 3
+  },
+  "red dragon wyrmling": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Red Dragon Wyrmling",
+    "line": 13817,
+    "heading_level": 3
+  },
+  "young red dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Young Red Dragon",
+    "line": 13890,
+    "heading_level": 3
+  },
+  "adult red dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Adult Red Dragon",
+    "line": 13963,
+    "heading_level": 3
+  },
+  "ancient red dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ancient Red Dragon",
+    "line": 14058,
+    "heading_level": 3
+  },
+  "remorhaz": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Remorhaz",
+    "line": 14155,
+    "heading_level": 3
+  },
+  "roc": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Roc",
+    "line": 14238,
+    "heading_level": 3
+  },
+  "roper": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Roper",
+    "line": 14318,
+    "heading_level": 3
+  },
+  "rust monster": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Rust Monster",
+    "line": 14401,
+    "heading_level": 3
+  },
+  "sahuagin warrior": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Sahuagin Warrior",
+    "line": 14488,
+    "heading_level": 3
+  },
+  "salamander": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Salamander",
+    "line": 14577,
+    "heading_level": 3
+  },
+  "satyr": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Satyr",
+    "line": 14658,
+    "heading_level": 3
+  },
+  "scout": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Scout",
+    "line": 14736,
+    "heading_level": 3
+  },
+  "sea hag": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Sea Hag",
+    "line": 14811,
+    "heading_level": 3
+  },
+  "shadow": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Shadow",
+    "line": 14894,
+    "heading_level": 3
+  },
+  "shambling mound": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Shambling Mound",
+    "line": 14981,
+    "heading_level": 3
+  },
+  "shield guardian": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Shield Guardian",
+    "line": 15063,
+    "heading_level": 3
+  },
+  "silver dragon wyrmling": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Silver Dragon Wyrmling",
+    "line": 15151,
+    "heading_level": 3
+  },
+  "young silver dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Young Silver Dragon",
+    "line": 15226,
+    "heading_level": 3
+  },
+  "adult silver dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Adult Silver Dragon",
+    "line": 15301,
+    "heading_level": 3
+  },
+  "ancient silver dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ancient Silver Dragon",
+    "line": 15398,
+    "heading_level": 3
+  },
+  "skeleton": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Skeleton",
+    "line": 15497,
+    "heading_level": 3
+  },
+  "warhorse skeleton": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Warhorse Skeleton",
+    "line": 15569,
+    "heading_level": 3
+  },
+  "minotaur skeleton": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Minotaur Skeleton",
+    "line": 15638,
+    "heading_level": 3
+  },
+  "solar": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Solar",
+    "line": 15711,
+    "heading_level": 3
+  },
+  "specter": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Specter",
+    "line": 15818,
+    "heading_level": 3
+  },
+  "sphinx of wonder": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Sphinx of Wonder",
+    "line": 15897,
+    "heading_level": 3
+  },
+  "sphinx of lore": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Sphinx of Lore",
+    "line": 15978,
+    "heading_level": 3
+  },
+  "sphinx of valor": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Sphinx of Valor",
+    "line": 16074,
+    "heading_level": 3
+  },
+  "spirit naga": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Spirit Naga",
+    "line": 16178,
+    "heading_level": 3
+  },
+  "sprite": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Sprite",
+    "line": 16262,
+    "heading_level": 3
+  },
+  "spy": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Spy",
+    "line": 16338,
+    "heading_level": 3
+  },
+  "stirge": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Stirge",
+    "line": 16417,
+    "heading_level": 3
+  },
+  "stone giant": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Stone Giant",
+    "line": 16487,
+    "heading_level": 3
+  },
+  "stone golem": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Stone Golem",
+    "line": 16567,
+    "heading_level": 3
+  },
+  "storm giant": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Storm Giant",
+    "line": 16655,
+    "heading_level": 3
+  },
+  "succubus": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Succubus",
+    "line": 16743,
+    "heading_level": 3
+  },
+  "tarrasque": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Tarrasque",
+    "line": 16834,
+    "heading_level": 3
+  },
+  "tough": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Tough",
+    "line": 16943,
+    "heading_level": 3
+  },
+  "tough boss": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Tough Boss",
+    "line": 17019,
+    "heading_level": 3
+  },
+  "treant": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Treant",
+    "line": 17099,
+    "heading_level": 3
+  },
+  "troll": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Troll",
+    "line": 17182,
+    "heading_level": 3
+  },
+  "troll limb": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Troll Limb",
+    "line": 17266,
+    "heading_level": 3
+  },
+  "unicorn": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Unicorn",
+    "line": 17343,
+    "heading_level": 3
+  },
+  "vampire familiar": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Vampire Familiar",
+    "line": 17446,
+    "heading_level": 3
+  },
+  "vampire spawn": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Vampire Spawn",
+    "line": 17531,
+    "heading_level": 3
+  },
+  "vampire": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Vampire",
+    "line": 17626,
+    "heading_level": 3
+  },
+  "vrock": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Vrock",
+    "line": 17742,
+    "heading_level": 3
+  },
+  "warrior infantry": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Warrior Infantry",
+    "line": 17827,
+    "heading_level": 3
+  },
+  "warrior veteran": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Warrior Veteran",
+    "line": 17901,
+    "heading_level": 3
+  },
+  "water elemental": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Water Elemental",
+    "line": 17982,
+    "heading_level": 3
+  },
+  "werebear": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Werebear",
+    "line": 18065,
+    "heading_level": 3
+  },
+  "wereboar": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Wereboar",
+    "line": 18148,
+    "heading_level": 3
+  },
+  "wererat": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Wererat",
+    "line": 18231,
+    "heading_level": 3
+  },
+  "weretiger": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Weretiger",
+    "line": 18314,
+    "heading_level": 3
+  },
+  "werewolf": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Werewolf",
+    "line": 18399,
+    "heading_level": 3
+  },
+  "white dragon wyrmling": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "White Dragon Wyrmling",
+    "line": 18488,
+    "heading_level": 3
+  },
+  "young white dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Young White Dragon",
+    "line": 18567,
+    "heading_level": 3
+  },
+  "adult white dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Adult White Dragon",
+    "line": 18646,
+    "heading_level": 3
+  },
+  "ancient white dragon": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ancient White Dragon",
+    "line": 18739,
+    "heading_level": 3
+  },
+  "wight": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Wight",
+    "line": 18834,
+    "heading_level": 3
+  },
+  "will o wisp": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Will-o'-Wisp",
+    "line": 18920,
+    "heading_level": 3
+  },
+  "winter wolf": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Winter Wolf",
+    "line": 19013,
+    "heading_level": 3
+  },
+  "worg": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Worg",
+    "line": 19096,
+    "heading_level": 3
+  },
+  "wraith": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Wraith",
+    "line": 19169,
+    "heading_level": 3
+  },
+  "wyvern": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Wyvern",
+    "line": 19254,
+    "heading_level": 3
+  },
+  "xorn": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Xorn",
+    "line": 19328,
+    "heading_level": 3
+  },
+  "zombie": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Zombie",
+    "line": 19417,
+    "heading_level": 3
+  },
+  "ogre zombie": {
+    "type": "monster",
+    "file": "monsters-A-Z.md",
+    "title": "Ogre Zombie",
+    "line": 19491,
+    "heading_level": 3
+  },
+  "actions": {
+    "type": "monster",
+    "file": "animals.md",
+    "title": "Actions",
+    "line": 65,
+    "heading_level": 3
+  },
+  "traits": {
+    "type": "monster",
+    "file": "animals.md",
+    "title": "Traits",
+    "line": 276,
+    "heading_level": 3
+  },
+  "bonus actions": {
+    "type": "monster",
+    "file": "animals.md",
+    "title": "Bonus Actions",
+    "line": 1499,
+    "heading_level": 3
+  },
+  "reactions": {
+    "type": "monster",
+    "file": "animals.md",
+    "title": "Reactions",
+    "line": 2882,
+    "heading_level": 3
+  },
+  "spell slots": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Spell Slots",
+    "line": 83,
+    "heading_level": 4
+  },
+  "casting without slots": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Casting without Slots",
+    "line": 91,
+    "heading_level": 4
+  },
+  "using a higher level spell slot": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Using a Higher-Level Spell Slot",
+    "line": 103,
+    "heading_level": 4
+  },
+  "acid arrow": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Acid Arrow",
+    "line": 262,
+    "heading_level": 4
+  },
+  "acid splash": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Acid Splash",
+    "line": 275,
+    "heading_level": 4
+  },
+  "aid": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Aid",
+    "line": 288,
+    "heading_level": 4
+  },
+  "alarm": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Alarm",
+    "line": 301,
+    "heading_level": 4
+  },
+  "alter self": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Alter Self",
+    "line": 316,
+    "heading_level": 4
+  },
+  "animal friendship": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Animal Friendship",
+    "line": 333,
+    "heading_level": 4
+  },
+  "animal messenger": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Animal Messenger",
+    "line": 347,
+    "heading_level": 4
+  },
+  "animal shapes": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Animal Shapes",
+    "line": 362,
+    "heading_level": 4
+  },
+  "animate dead": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Animate Dead",
+    "line": 377,
+    "heading_level": 4
+  },
+  "animate objects": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Animate Objects",
+    "line": 394,
+    "heading_level": 4
+  },
+  "animated object": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Animated Object",
+    "line": 412,
+    "heading_level": 4
+  },
+  "antilife shell": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Antilife Shell",
+    "line": 473,
+    "heading_level": 4
+  },
+  "antimagic field": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Antimagic Field",
+    "line": 486,
+    "heading_level": 4
+  },
+  "antipathy sympathy": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Antipathy/Sympathy",
+    "line": 503,
+    "heading_level": 4
+  },
+  "arcane eye": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Arcane Eye",
+    "line": 521,
+    "heading_level": 4
+  },
+  "arcane hand": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Arcane Hand",
+    "line": 534,
+    "heading_level": 4
+  },
+  "arcane lock": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Arcane Lock",
+    "line": 559,
+    "heading_level": 4
+  },
+  "arcane sword": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Arcane Sword",
+    "line": 570,
+    "heading_level": 4
+  },
+  "arcanist s magic aura": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Arcanist's Magic Aura",
+    "line": 585,
+    "heading_level": 4
+  },
+  "astral projection": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Astral Projection",
+    "line": 600,
+    "heading_level": 4
+  },
+  "augury": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Augury",
+    "line": 619,
+    "heading_level": 4
+  },
+  "aura of life": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Aura of Life",
+    "line": 663,
+    "heading_level": 4
+  },
+  "awaken": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Awaken",
+    "line": 674,
+    "heading_level": 4
+  },
+  "bane": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Bane",
+    "line": 688,
+    "heading_level": 4
+  },
+  "banishment": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Banishment",
+    "line": 701,
+    "heading_level": 4
+  },
+  "barkskin": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Barkskin",
+    "line": 716,
+    "heading_level": 4
+  },
+  "beacon of hope": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Beacon of Hope",
+    "line": 728,
+    "heading_level": 4
+  },
+  "befuddlement": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Befuddlement",
+    "line": 739,
+    "heading_level": 4
+  },
+  "bestow curse": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Bestow Curse",
+    "line": 754,
+    "heading_level": 4
+  },
+  "black tentacles": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Black Tentacles",
+    "line": 772,
+    "heading_level": 4
+  },
+  "blade barrier": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Blade Barrier",
+    "line": 787,
+    "heading_level": 4
+  },
+  "bless": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Bless",
+    "line": 800,
+    "heading_level": 4
+  },
+  "blight": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Blight",
+    "line": 814,
+    "heading_level": 4
+  },
+  "blindness deafness": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Blindness/Deafness",
+    "line": 829,
+    "heading_level": 4
+  },
+  "blink": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Blink",
+    "line": 842,
+    "heading_level": 4
+  },
+  "blur": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Blur",
+    "line": 856,
+    "heading_level": 4
+  },
+  "burning hands": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Burning Hands",
+    "line": 867,
+    "heading_level": 4
+  },
+  "call lightning": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Call Lightning",
+    "line": 882,
+    "heading_level": 4
+  },
+  "calm emotions": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Calm Emotions",
+    "line": 901,
+    "heading_level": 4
+  },
+  "chain lightning": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Chain Lightning",
+    "line": 915,
+    "heading_level": 4
+  },
+  "charm monster": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Charm Monster",
+    "line": 930,
+    "heading_level": 4
+  },
+  "charm person": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Charm Person",
+    "line": 942,
+    "heading_level": 4
+  },
+  "chill touch": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Chill Touch",
+    "line": 955,
+    "heading_level": 4
+  },
+  "chromatic orb": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Chromatic Orb",
+    "line": 968,
+    "heading_level": 4
+  },
+  "circle of death": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Circle of Death",
+    "line": 983,
+    "heading_level": 4
+  },
+  "clairvoyance": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Clairvoyance",
+    "line": 996,
+    "heading_level": 4
+  },
+  "clone": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Clone",
+    "line": 1011,
+    "heading_level": 4
+  },
+  "cloudkill": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Cloudkill",
+    "line": 1023,
+    "heading_level": 4
+  },
+  "color spray": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Color Spray",
+    "line": 1040,
+    "heading_level": 4
+  },
+  "command": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Command",
+    "line": 1051,
+    "heading_level": 4
+  },
+  "commune": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Commune",
+    "line": 1074,
+    "heading_level": 4
+  },
+  "commune with nature": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Commune with Nature",
+    "line": 1089,
+    "heading_level": 4
+  },
+  "comprehend languages": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Comprehend Languages",
+    "line": 1111,
+    "heading_level": 4
+  },
+  "compulsion": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Compulsion",
+    "line": 1122,
+    "heading_level": 4
+  },
+  "cone of cold": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Cone of Cold",
+    "line": 1135,
+    "heading_level": 4
+  },
+  "confusion": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Confusion",
+    "line": 1148,
+    "heading_level": 4
+  },
+  "conjure animals": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Conjure Animals",
+    "line": 1190,
+    "heading_level": 4
+  },
+  "conjure celestial": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Conjure Celestial",
+    "line": 1208,
+    "heading_level": 4
+  },
+  "conjure elemental": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Conjure Elemental",
+    "line": 1229,
+    "heading_level": 4
+  },
+  "conjure fey": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Conjure Fey",
+    "line": 1246,
+    "heading_level": 4
+  },
+  "conjure minor elementals": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Conjure Minor Elementals",
+    "line": 1261,
+    "heading_level": 4
+  },
+  "conjure woodland beings": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Conjure Woodland Beings",
+    "line": 1276,
+    "heading_level": 4
+  },
+  "contact other plane": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Contact Other Plane",
+    "line": 1292,
+    "heading_level": 4
+  },
+  "contagion": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Contagion",
+    "line": 1305,
+    "heading_level": 4
+  },
+  "contingency": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Contingency",
+    "line": 1320,
+    "heading_level": 4
+  },
+  "continual flame": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Continual Flame",
+    "line": 1335,
+    "heading_level": 4
+  },
+  "control water": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Control Water",
+    "line": 1346,
+    "heading_level": 4
+  },
+  "control weather": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Control Weather",
+    "line": 1368,
+    "heading_level": 4
+  },
+  "counterspell": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Counterspell",
+    "line": 1488,
+    "heading_level": 4
+  },
+  "create food and water": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Create Food and Water",
+    "line": 1499,
+    "heading_level": 4
+  },
+  "create or destroy water": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Create or Destroy Water",
+    "line": 1510,
+    "heading_level": 4
+  },
+  "create undead": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Create Undead",
+    "line": 1527,
+    "heading_level": 4
+  },
+  "creation": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Creation",
+    "line": 1544,
+    "heading_level": 4
+  },
+  "cure wounds": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Cure Wounds",
+    "line": 1592,
+    "heading_level": 4
+  },
+  "dancing lights": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Dancing Lights",
+    "line": 1605,
+    "heading_level": 4
+  },
+  "darkness": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Darkness",
+    "line": 1617,
+    "heading_level": 4
+  },
+  "darkvision": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Darkvision",
+    "line": 1632,
+    "heading_level": 4
+  },
+  "daylight": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Daylight",
+    "line": 1643,
+    "heading_level": 4
+  },
+  "death ward": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Death Ward",
+    "line": 1658,
+    "heading_level": 4
+  },
+  "delayed blast fireball": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Delayed Blast Fireball",
+    "line": 1671,
+    "heading_level": 4
+  },
+  "demiplane": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Demiplane",
+    "line": 1690,
+    "heading_level": 4
+  },
+  "detect evil and good": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Detect Evil and Good",
+    "line": 1704,
+    "heading_level": 4
+  },
+  "detect magic": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Detect Magic",
+    "line": 1717,
+    "heading_level": 4
+  },
+  "detect poison and disease": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Detect Poison and Disease",
+    "line": 1730,
+    "heading_level": 4
+  },
+  "detect thoughts": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Detect Thoughts",
+    "line": 1743,
+    "heading_level": 4
+  },
+  "dimension door": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Dimension Door",
+    "line": 1762,
+    "heading_level": 4
+  },
+  "disguise self": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Disguise Self",
+    "line": 1776,
+    "heading_level": 4
+  },
+  "disintegrate": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Disintegrate",
+    "line": 1791,
+    "heading_level": 4
+  },
+  "dispel evil and good": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Dispel Evil and Good",
+    "line": 1808,
+    "heading_level": 4
+  },
+  "dispel magic": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Dispel Magic",
+    "line": 1823,
+    "heading_level": 4
+  },
+  "dissonant whispers": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Dissonant Whispers",
+    "line": 1836,
+    "heading_level": 4
+  },
+  "divination": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Divination",
+    "line": 1849,
+    "heading_level": 4
+  },
+  "divine favor": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Divine Favor",
+    "line": 1862,
+    "heading_level": 4
+  },
+  "divine smite": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Divine Smite",
+    "line": 1873,
+    "heading_level": 4
+  },
+  "divine word": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Divine Word",
+    "line": 1886,
+    "heading_level": 4
+  },
+  "dominate beast": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Dominate Beast",
+    "line": 1926,
+    "heading_level": 4
+  },
+  "dominate monster": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Dominate Monster",
+    "line": 1943,
+    "heading_level": 4
+  },
+  "dominate person": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Dominate Person",
+    "line": 1959,
+    "heading_level": 4
+  },
+  "dragon s breath": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Dragon's Breath",
+    "line": 1976,
+    "heading_level": 4
+  },
+  "dream": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Dream",
+    "line": 1989,
+    "heading_level": 4
+  },
+  "druidcraft": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Druidcraft",
+    "line": 2006,
+    "heading_level": 4
+  },
+  "earthquake": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Earthquake",
+    "line": 2025,
+    "heading_level": 4
+  },
+  "eldritch blast": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Eldritch Blast",
+    "line": 2046,
+    "heading_level": 4
+  },
+  "elementalism": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Elementalism",
+    "line": 2059,
+    "heading_level": 4
+  },
+  "enhance ability": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Enhance Ability",
+    "line": 2080,
+    "heading_level": 4
+  },
+  "enlarge reduce": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Enlarge/Reduce",
+    "line": 2093,
+    "heading_level": 4
+  },
+  "ensnaring strike": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Ensnaring Strike",
+    "line": 2110,
+    "heading_level": 4
+  },
+  "entangle": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Entangle",
+    "line": 2125,
+    "heading_level": 4
+  },
+  "enthrall": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Enthrall",
+    "line": 2138,
+    "heading_level": 4
+  },
+  "etherealness": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Etherealness",
+    "line": 2149,
+    "heading_level": 4
+  },
+  "expeditious retreat": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Expeditious Retreat",
+    "line": 2168,
+    "heading_level": 4
+  },
+  "eyebite": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Eyebite",
+    "line": 2179,
+    "heading_level": 4
+  },
+  "fabricate": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Fabricate",
+    "line": 2198,
+    "heading_level": 4
+  },
+  "faerie fire": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Faerie Fire",
+    "line": 2213,
+    "heading_level": 4
+  },
+  "faithful hound": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Faithful Hound",
+    "line": 2226,
+    "heading_level": 4
+  },
+  "false life": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "False Life",
+    "line": 2243,
+    "heading_level": 4
+  },
+  "fear": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Fear",
+    "line": 2256,
+    "heading_level": 4
+  },
+  "feather fall": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Feather Fall",
+    "line": 2269,
+    "heading_level": 4
+  },
+  "find familiar": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Find Familiar",
+    "line": 2280,
+    "heading_level": 4
+  },
+  "find steed": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Find Steed",
+    "line": 2301,
+    "heading_level": 4
+  },
+  "find the path": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Find the Path",
+    "line": 2392,
+    "heading_level": 4
+  },
+  "find traps": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Find Traps",
+    "line": 2405,
+    "heading_level": 4
+  },
+  "finger of death": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Finger of Death",
+    "line": 2418,
+    "heading_level": 4
+  },
+  "fireball": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Fireball",
+    "line": 2431,
+    "heading_level": 4
+  },
+  "fire bolt": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Fire Bolt",
+    "line": 2446,
+    "heading_level": 4
+  },
+  "fire shield": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Fire Shield",
+    "line": 2459,
+    "heading_level": 4
+  },
+  "fire storm": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Fire Storm",
+    "line": 2474,
+    "heading_level": 4
+  },
+  "flame blade": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Flame Blade",
+    "line": 2487,
+    "heading_level": 4
+  },
+  "flame strike": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Flame Strike",
+    "line": 2504,
+    "heading_level": 4
+  },
+  "flaming sphere": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Flaming Sphere",
+    "line": 2517,
+    "heading_level": 4
+  },
+  "flesh to stone": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Flesh to Stone",
+    "line": 2534,
+    "heading_level": 4
+  },
+  "floating disk": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Floating Disk",
+    "line": 2549,
+    "heading_level": 4
+  },
+  "fly": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Fly",
+    "line": 2564,
+    "heading_level": 4
+  },
+  "fog cloud": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Fog Cloud",
+    "line": 2577,
+    "heading_level": 4
+  },
+  "forbiddance": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Forbiddance",
+    "line": 2590,
+    "heading_level": 4
+  },
+  "forcecage": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Forcecage",
+    "line": 2607,
+    "heading_level": 4
+  },
+  "foresight": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Foresight",
+    "line": 2626,
+    "heading_level": 4
+  },
+  "freedom of movement": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Freedom of Movement",
+    "line": 2637,
+    "heading_level": 4
+  },
+  "freezing sphere": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Freezing Sphere",
+    "line": 2652,
+    "heading_level": 4
+  },
+  "gaseous form": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Gaseous Form",
+    "line": 2669,
+    "heading_level": 4
+  },
+  "gate": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Gate",
+    "line": 2686,
+    "heading_level": 4
+  },
+  "geas": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Geas",
+    "line": 2703,
+    "heading_level": 4
+  },
+  "gentle repose": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Gentle Repose",
+    "line": 2722,
+    "heading_level": 4
+  },
+  "giant insect": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Giant Insect",
+    "line": 2735,
+    "heading_level": 4
+  },
+  "glibness": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Glibness",
+    "line": 2824,
+    "heading_level": 4
+  },
+  "globe of invulnerability": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Globe of Invulnerability",
+    "line": 2835,
+    "heading_level": 4
+  },
+  "glyph of warding": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Glyph of Warding",
+    "line": 2850,
+    "heading_level": 4
+  },
+  "goodberry": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Goodberry",
+    "line": 2878,
+    "heading_level": 4
+  },
+  "grease": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Grease",
+    "line": 2891,
+    "heading_level": 4
+  },
+  "greater invisibility": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Greater Invisibility",
+    "line": 2904,
+    "heading_level": 4
+  },
+  "greater restoration": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Greater Restoration",
+    "line": 2915,
+    "heading_level": 4
+  },
+  "guardian of faith": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Guardian of Faith",
+    "line": 2932,
+    "heading_level": 4
+  },
+  "guards and wards": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Guards and Wards",
+    "line": 2945,
+    "heading_level": 4
+  },
+  "guidance": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Guidance",
+    "line": 2973,
+    "heading_level": 4
+  },
+  "guiding bolt": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Guiding Bolt",
+    "line": 2984,
+    "heading_level": 4
+  },
+  "gust of wind": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Gust of Wind",
+    "line": 2997,
+    "heading_level": 4
+  },
+  "hallow": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Hallow",
+    "line": 3014,
+    "heading_level": 4
+  },
+  "hallucinatory terrain": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Hallucinatory Terrain",
+    "line": 3048,
+    "heading_level": 4
+  },
+  "harm": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Harm",
+    "line": 3061,
+    "heading_level": 4
+  },
+  "haste": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Haste",
+    "line": 3072,
+    "heading_level": 4
+  },
+  "heal": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Heal",
+    "line": 3085,
+    "heading_level": 4
+  },
+  "healing word": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Healing Word",
+    "line": 3098,
+    "heading_level": 4
+  },
+  "heat metal": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Heat Metal",
+    "line": 3111,
+    "heading_level": 4
+  },
+  "hellish rebuke": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Hellish Rebuke",
+    "line": 3125,
+    "heading_level": 4
+  },
+  "heroes feast": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Heroes' Feast",
+    "line": 3138,
+    "heading_level": 4
+  },
+  "heroism": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Heroism",
+    "line": 3151,
+    "heading_level": 4
+  },
+  "hex": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Hex",
+    "line": 3164,
+    "heading_level": 4
+  },
+  "hideous laughter": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Hideous Laughter",
+    "line": 3179,
+    "heading_level": 4
+  },
+  "hold monster": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Hold Monster",
+    "line": 3194,
+    "heading_level": 4
+  },
+  "hold person": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Hold Person",
+    "line": 3207,
+    "heading_level": 4
+  },
+  "holy aura": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Holy Aura",
+    "line": 3220,
+    "heading_level": 4
+  },
+  "hunter s mark": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Hunter's Mark",
+    "line": 3231,
+    "heading_level": 4
+  },
+  "hypnotic pattern": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Hypnotic Pattern",
+    "line": 3246,
+    "heading_level": 4
+  },
+  "ice knife": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Ice Knife",
+    "line": 3259,
+    "heading_level": 4
+  },
+  "ice storm": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Ice Storm",
+    "line": 3272,
+    "heading_level": 4
+  },
+  "identify": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Identify",
+    "line": 3286,
+    "heading_level": 4
+  },
+  "illusory script": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Illusory Script",
+    "line": 3299,
+    "heading_level": 4
+  },
+  "imprisonment": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Imprisonment",
+    "line": 3314,
+    "heading_level": 4
+  },
+  "incendiary cloud": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Incendiary Cloud",
+    "line": 3341,
+    "heading_level": 4
+  },
+  "inflict wounds": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Inflict Wounds",
+    "line": 3355,
+    "heading_level": 4
+  },
+  "insect plague": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Insect Plague",
+    "line": 3368,
+    "heading_level": 4
+  },
+  "instant summons": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Instant Summons",
+    "line": 3383,
+    "heading_level": 4
+  },
+  "irresistible dance": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Irresistible Dance",
+    "line": 3398,
+    "heading_level": 4
+  },
+  "invisibility": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Invisibility",
+    "line": 3411,
+    "heading_level": 4
+  },
+  "jump": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Jump",
+    "line": 3424,
+    "heading_level": 4
+  },
+  "knock": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Knock",
+    "line": 3437,
+    "heading_level": 4
+  },
+  "legend lore": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Legend Lore",
+    "line": 3453,
+    "heading_level": 4
+  },
+  "lesser restoration": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Lesser Restoration",
+    "line": 3468,
+    "heading_level": 4
+  },
+  "levitate": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Levitate",
+    "line": 3479,
+    "heading_level": 4
+  },
+  "light": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Light",
+    "line": 3494,
+    "heading_level": 4
+  },
+  "lightning bolt": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Lightning Bolt",
+    "line": 3507,
+    "heading_level": 4
+  },
+  "locate animals or plants": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Locate Animals or Plants",
+    "line": 3520,
+    "heading_level": 4
+  },
+  "locate creature": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Locate Creature",
+    "line": 3531,
+    "heading_level": 4
+  },
+  "locate object": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Locate Object",
+    "line": 3546,
+    "heading_level": 4
+  },
+  "longstrider": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Longstrider",
+    "line": 3561,
+    "heading_level": 4
+  },
+  "mage armor": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Mage Armor",
+    "line": 3574,
+    "heading_level": 4
+  },
+  "mage hand": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Mage Hand",
+    "line": 3585,
+    "heading_level": 4
+  },
+  "magic circle": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Magic Circle",
+    "line": 3602,
+    "heading_level": 4
+  },
+  "magic jar": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Magic Jar",
+    "line": 3623,
+    "heading_level": 4
+  },
+  "magic missile": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Magic Missile",
+    "line": 3646,
+    "heading_level": 4
+  },
+  "magic mouth": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Magic Mouth",
+    "line": 3659,
+    "heading_level": 4
+  },
+  "magic weapon": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Magic Weapon",
+    "line": 3674,
+    "heading_level": 4
+  },
+  "magnificent mansion": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Magnificent Mansion",
+    "line": 3687,
+    "heading_level": 4
+  },
+  "major image": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Major Image",
+    "line": 3706,
+    "heading_level": 4
+  },
+  "mass cure wounds": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Mass Cure Wounds",
+    "line": 3723,
+    "heading_level": 4
+  },
+  "mass heal": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Mass Heal",
+    "line": 3736,
+    "heading_level": 4
+  },
+  "mass healing word": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Mass Healing Word",
+    "line": 3747,
+    "heading_level": 4
+  },
+  "mass suggestion": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Mass Suggestion",
+    "line": 3760,
+    "heading_level": 4
+  },
+  "maze": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Maze",
+    "line": 3775,
+    "heading_level": 4
+  },
+  "meld into stone": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Meld into Stone",
+    "line": 3790,
+    "heading_level": 4
+  },
+  "mending": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Mending",
+    "line": 3805,
+    "heading_level": 4
+  },
+  "message": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Message",
+    "line": 3818,
+    "heading_level": 4
+  },
+  "meteor swarm": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Meteor Swarm",
+    "line": 3830,
+    "heading_level": 4
+  },
+  "mind blank": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Mind Blank",
+    "line": 3843,
+    "heading_level": 4
+  },
+  "mind spike": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Mind Spike",
+    "line": 3854,
+    "heading_level": 4
+  },
+  "minor illusion": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Minor Illusion",
+    "line": 3869,
+    "heading_level": 4
+  },
+  "mirage arcane": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Mirage Arcane",
+    "line": 3886,
+    "heading_level": 4
+  },
+  "mirror image": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Mirror Image",
+    "line": 3904,
+    "heading_level": 4
+  },
+  "mislead": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Mislead",
+    "line": 3919,
+    "heading_level": 4
+  },
+  "misty step": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Misty Step",
+    "line": 3934,
+    "heading_level": 4
+  },
+  "modify memory": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Modify Memory",
+    "line": 3945,
+    "heading_level": 4
+  },
+  "moonbeam": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Moonbeam",
+    "line": 3966,
+    "heading_level": 4
+  },
+  "move earth": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Move Earth",
+    "line": 3980,
+    "heading_level": 4
+  },
+  "nondetection": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Nondetection",
+    "line": 3997,
+    "heading_level": 4
+  },
+  "passwall": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Passwall",
+    "line": 4009,
+    "heading_level": 4
+  },
+  "pass without trace": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Pass without Trace",
+    "line": 4022,
+    "heading_level": 4
+  },
+  "phantasmal force": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Phantasmal Force",
+    "line": 4033,
+    "heading_level": 4
+  },
+  "phantasmal killer": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Phantasmal Killer",
+    "line": 4050,
+    "heading_level": 4
+  },
+  "phantom steed": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Phantom Steed",
+    "line": 4065,
+    "heading_level": 4
+  },
+  "planar ally": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Planar Ally",
+    "line": 4078,
+    "heading_level": 4
+  },
+  "planar binding": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Planar Binding",
+    "line": 4097,
+    "heading_level": 4
+  },
+  "plane shift": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Plane Shift",
+    "line": 4111,
+    "heading_level": 4
+  },
+  "plant growth": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Plant Growth",
+    "line": 4124,
+    "heading_level": 4
+  },
+  "poison spray": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Poison Spray",
+    "line": 4139,
+    "heading_level": 4
+  },
+  "polymorph": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Polymorph",
+    "line": 4152,
+    "heading_level": 4
+  },
+  "power word heal": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Power Word Heal",
+    "line": 4168,
+    "heading_level": 4
+  },
+  "power word kill": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Power Word Kill",
+    "line": 4179,
+    "heading_level": 4
+  },
+  "power word stun": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Power Word Stun",
+    "line": 4190,
+    "heading_level": 4
+  },
+  "prayer of healing": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Prayer of Healing",
+    "line": 4203,
+    "heading_level": 4
+  },
+  "prestidigitation": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Prestidigitation",
+    "line": 4216,
+    "heading_level": 4
+  },
+  "prismatic spray": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Prismatic Spray",
+    "line": 4239,
+    "heading_level": 4
+  },
+  "prismatic wall": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Prismatic Wall",
+    "line": 4295,
+    "heading_level": 4
+  },
+  "private sanctum": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Private Sanctum",
+    "line": 4353,
+    "heading_level": 4
+  },
+  "produce flame": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Produce Flame",
+    "line": 4377,
+    "heading_level": 4
+  },
+  "programmed illusion": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Programmed Illusion",
+    "line": 4392,
+    "heading_level": 4
+  },
+  "project image": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Project Image",
+    "line": 4410,
+    "heading_level": 4
+  },
+  "protection from energy": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Protection from Energy",
+    "line": 4425,
+    "heading_level": 4
+  },
+  "protection from evil and good": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Protection from Evil and Good",
+    "line": 4436,
+    "heading_level": 4
+  },
+  "protection from poison": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Protection from Poison",
+    "line": 4449,
+    "heading_level": 4
+  },
+  "purify food and drink": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Purify Food and Drink",
+    "line": 4460,
+    "heading_level": 4
+  },
+  "raise dead": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Raise Dead",
+    "line": 4471,
+    "heading_level": 4
+  },
+  "ray of enfeeblement": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Ray of Enfeeblement",
+    "line": 4488,
+    "heading_level": 4
+  },
+  "ray of frost": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Ray of Frost",
+    "line": 4501,
+    "heading_level": 4
+  },
+  "regenerate": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Regenerate",
+    "line": 4514,
+    "heading_level": 4
+  },
+  "ray of sickness": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Ray of Sickness",
+    "line": 4525,
+    "heading_level": 4
+  },
+  "reincarnate": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Reincarnate",
+    "line": 4538,
+    "heading_level": 4
+  },
+  "remove curse": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Remove Curse",
+    "line": 4594,
+    "heading_level": 4
+  },
+  "resilient sphere": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Resilient Sphere",
+    "line": 4606,
+    "heading_level": 4
+  },
+  "resistance": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Resistance",
+    "line": 4623,
+    "heading_level": 4
+  },
+  "resurrection": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Resurrection",
+    "line": 4634,
+    "heading_level": 4
+  },
+  "reverse gravity": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Reverse Gravity",
+    "line": 4650,
+    "heading_level": 4
+  },
+  "revivify": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Revivify",
+    "line": 4663,
+    "heading_level": 4
+  },
+  "rope trick": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Rope Trick",
+    "line": 4674,
+    "heading_level": 4
+  },
+  "sacred flame": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Sacred Flame",
+    "line": 4687,
+    "heading_level": 4
+  },
+  "sanctuary": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Sanctuary",
+    "line": 4700,
+    "heading_level": 4
+  },
+  "scorching ray": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Scorching Ray",
+    "line": 4711,
+    "heading_level": 4
+  },
+  "scrying": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Scrying",
+    "line": 4724,
+    "heading_level": 4
+  },
+  "searing smite": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Searing Smite",
+    "line": 4787,
+    "heading_level": 4
+  },
+  "secret chest": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Secret Chest",
+    "line": 4800,
+    "heading_level": 4
+  },
+  "see invisibility": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "See Invisibility",
+    "line": 4815,
+    "heading_level": 4
+  },
+  "seeming": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Seeming",
+    "line": 4826,
+    "heading_level": 4
+  },
+  "sending": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Sending",
+    "line": 4843,
+    "heading_level": 4
+  },
+  "sequester": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Sequester",
+    "line": 4858,
+    "heading_level": 4
+  },
+  "shapechange": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Shapechange",
+    "line": 4873,
+    "heading_level": 4
+  },
+  "shatter": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Shatter",
+    "line": 4890,
+    "heading_level": 4
+  },
+  "shield": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Shield",
+    "line": 4905,
+    "heading_level": 4
+  },
+  "shield of faith": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Shield of Faith",
+    "line": 4917,
+    "heading_level": 4
+  },
+  "shillelagh": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Shillelagh",
+    "line": 4928,
+    "heading_level": 4
+  },
+  "shining smite": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Shining Smite",
+    "line": 4943,
+    "heading_level": 4
+  },
+  "shocking grasp": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Shocking Grasp",
+    "line": 4956,
+    "heading_level": 4
+  },
+  "silence": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Silence",
+    "line": 4969,
+    "heading_level": 4
+  },
+  "silent image": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Silent Image",
+    "line": 4980,
+    "heading_level": 4
+  },
+  "simulacrum": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Simulacrum",
+    "line": 4995,
+    "heading_level": 4
+  },
+  "sleep": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Sleep",
+    "line": 5011,
+    "heading_level": 4
+  },
+  "sleet storm": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Sleet Storm",
+    "line": 5024,
+    "heading_level": 4
+  },
+  "slow": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Slow",
+    "line": 5037,
+    "heading_level": 4
+  },
+  "sorcerous burst": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Sorcerous Burst",
+    "line": 5052,
+    "heading_level": 4
+  },
+  "spare the dying": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Spare the Dying",
+    "line": 5067,
+    "heading_level": 4
+  },
+  "speak with animals": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Speak with Animals",
+    "line": 5080,
+    "heading_level": 4
+  },
+  "speak with dead": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Speak with Dead",
+    "line": 5093,
+    "heading_level": 4
+  },
+  "speak with plants": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Speak with Plants",
+    "line": 5106,
+    "heading_level": 4
+  },
+  "spider climb": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Spider Climb",
+    "line": 5123,
+    "heading_level": 4
+  },
+  "spike growth": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Spike Growth",
+    "line": 5136,
+    "heading_level": 4
+  },
+  "spirit guardians": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Spirit Guardians",
+    "line": 5149,
+    "heading_level": 4
+  },
+  "spiritual weapon": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Spiritual Weapon",
+    "line": 5164,
+    "heading_level": 4
+  },
+  "starry wisp": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Starry Wisp",
+    "line": 5179,
+    "heading_level": 4
+  },
+  "stinking cloud": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Stinking Cloud",
+    "line": 5192,
+    "heading_level": 4
+  },
+  "stone shape": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Stone Shape",
+    "line": 5205,
+    "heading_level": 4
+  },
+  "stoneskin": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Stoneskin",
+    "line": 5216,
+    "heading_level": 4
+  },
+  "storm of vengeance": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Storm of Vengeance",
+    "line": 5227,
+    "heading_level": 4
+  },
+  "suggestion": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Suggestion",
+    "line": 5247,
+    "heading_level": 4
+  },
+  "summon dragon": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Summon Dragon",
+    "line": 5260,
+    "heading_level": 4
+  },
+  "sunbeam": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Sunbeam",
+    "line": 5345,
+    "heading_level": 4
+  },
+  "sunburst": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Sunburst",
+    "line": 5360,
+    "heading_level": 4
+  },
+  "symbol": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Symbol",
+    "line": 5375,
+    "heading_level": 4
+  },
+  "telekinesis": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Telekinesis",
+    "line": 5408,
+    "heading_level": 4
+  },
+  "telepathic bond": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Telepathic Bond",
+    "line": 5425,
+    "heading_level": 4
+  },
+  "teleport": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Teleport",
+    "line": 5438,
+    "heading_level": 4
+  },
+  "teleportation circle": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Teleportation Circle",
+    "line": 5526,
+    "heading_level": 4
+  },
+  "thaumaturgy": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Thaumaturgy",
+    "line": 5543,
+    "heading_level": 4
+  },
+  "thunderwave": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Thunderwave",
+    "line": 5566,
+    "heading_level": 4
+  },
+  "time stop": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Time Stop",
+    "line": 5581,
+    "heading_level": 4
+  },
+  "tiny hut": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Tiny Hut",
+    "line": 5594,
+    "heading_level": 4
+  },
+  "tongues": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Tongues",
+    "line": 5611,
+    "heading_level": 4
+  },
+  "transport via plants": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Transport via Plants",
+    "line": 5622,
+    "heading_level": 4
+  },
+  "tree stride": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Tree Stride",
+    "line": 5633,
+    "heading_level": 4
+  },
+  "true polymorph": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "True Polymorph",
+    "line": 5646,
+    "heading_level": 4
+  },
+  "true resurrection": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "True Resurrection",
+    "line": 5673,
+    "heading_level": 4
+  },
+  "true seeing": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "True Seeing",
+    "line": 5688,
+    "heading_level": 4
+  },
+  "true strike": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "True Strike",
+    "line": 5699,
+    "heading_level": 4
+  },
+  "tsunami": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Tsunami",
+    "line": 5712,
+    "heading_level": 4
+  },
+  "unseen servant": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Unseen Servant",
+    "line": 5729,
+    "heading_level": 4
+  },
+  "vampiric touch": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Vampiric Touch",
+    "line": 5744,
+    "heading_level": 4
+  },
+  "vicious mockery": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Vicious Mockery",
+    "line": 5759,
+    "heading_level": 4
+  },
+  "vitriolic sphere": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Vitriolic Sphere",
+    "line": 5772,
+    "heading_level": 4
+  },
+  "wall of fire": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Wall of Fire",
+    "line": 5785,
+    "heading_level": 4
+  },
+  "wall of force": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Wall of Force",
+    "line": 5802,
+    "heading_level": 4
+  },
+  "wall of ice": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Wall of Ice",
+    "line": 5815,
+    "heading_level": 4
+  },
+  "wall of stone": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Wall of Stone",
+    "line": 5833,
+    "heading_level": 4
+  },
+  "wall of thorns": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Wall of Thorns",
+    "line": 5854,
+    "heading_level": 4
+  },
+  "warding bond": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Warding Bond",
+    "line": 5871,
+    "heading_level": 4
+  },
+  "water breathing": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Water Breathing",
+    "line": 5884,
+    "heading_level": 4
+  },
+  "water walk": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Water Walk",
+    "line": 5895,
+    "heading_level": 4
+  },
+  "web": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Web",
+    "line": 5908,
+    "heading_level": 4
+  },
+  "weird": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Weird",
+    "line": 5927,
+    "heading_level": 4
+  },
+  "wind walk": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Wind Walk",
+    "line": 5940,
+    "heading_level": 4
+  },
+  "wind wall": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Wind Wall",
+    "line": 5953,
+    "heading_level": 4
+  },
+  "wish": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Wish",
+    "line": 5968,
+    "heading_level": 4
+  },
+  "word of recall": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Word of Recall",
+    "line": 6001,
+    "heading_level": 4
+  },
+  "zone of truth": {
+    "type": "spell",
+    "file": "spells.md",
+    "title": "Zone of Truth",
+    "line": 6014,
+    "heading_level": 4
+  },
+  "armor": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Armor",
+    "line": 58,
+    "heading_level": 3
+  },
+  "potions": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Potions",
+    "line": 64,
+    "heading_level": 3
+  },
+  "rings": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Rings",
+    "line": 119,
+    "heading_level": 3
+  },
+  "rods": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Rods",
+    "line": 123,
+    "heading_level": 3
+  },
+  "scrolls": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Scrolls",
+    "line": 129,
+    "heading_level": 3
+  },
+  "staffs": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Staffs",
+    "line": 137,
+    "heading_level": 3
+  },
+  "wands": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Wands",
+    "line": 143,
+    "heading_level": 3
+  },
+  "weapons": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Weapons",
+    "line": 149,
+    "heading_level": 3
+  },
+  "wondrous items": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Wondrous Items",
+    "line": 155,
+    "heading_level": 3
+  },
+  "magic item values by rarity": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Magic Item Values by Rarity",
+    "line": 177,
+    "heading_level": 3
+  },
+  "command word": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Command Word",
+    "line": 223,
+    "heading_level": 3
+  },
+  "consumable items": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Consumable Items",
+    "line": 227,
+    "heading_level": 3
+  },
+  "arcana proficiency": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Arcana Proficiency",
+    "line": 263,
+    "heading_level": 3
+  },
+  "tools": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Tools",
+    "line": 267,
+    "heading_level": 3
+  },
+  "abilities": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Abilities",
+    "line": 389,
+    "heading_level": 3
+  },
+  "alignment": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Alignment",
+    "line": 393,
+    "heading_level": 3
+  },
+  "communication": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Communication",
+    "line": 397,
+    "heading_level": 3
+  },
+  "senses": {
+    "type": "item",
+    "file": "magic-items.md",
+    "title": "Senses",
+    "line": 401,
+    "heading_level": 3
+  },
+  "weapon proficiency": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Weapon Proficiency",
+    "line": 60,
+    "heading_level": 3
+  },
+  "properties": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Properties",
+    "line": 64,
+    "heading_level": 3
+  },
+  "mastery properties": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Mastery Properties",
+    "line": 90,
+    "heading_level": 3
+  },
+  "armor training": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Armor Training",
+    "line": 592,
+    "heading_level": 3
+  },
+  "one at a time": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "One at a Time",
+    "line": 600,
+    "heading_level": 3
+  },
+  "tool proficiency": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Tool Proficiency",
+    "line": 616,
+    "heading_level": 3
+  },
+  "mounts and cargo": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Mounts and Cargo",
+    "line": 1686,
+    "heading_level": 3
+  },
+  "barding": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Barding",
+    "line": 1690,
+    "heading_level": 3
+  },
+  "saddles": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Saddles",
+    "line": 1694,
+    "heading_level": 3
+  },
+  "large vehicles": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Large Vehicles",
+    "line": 1821,
+    "heading_level": 3
+  },
+  "wretched free": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Wretched (Free)",
+    "line": 1948,
+    "heading_level": 3
+  },
+  "squalid 1 sp per day": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Squalid (1 SP per Day)",
+    "line": 1952,
+    "heading_level": 3
+  },
+  "poor 2 sp per day": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Poor (2 SP per Day)",
+    "line": 1956,
+    "heading_level": 3
+  },
+  "modest 1 gp per day": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Modest (1 GP per Day)",
+    "line": 1960,
+    "heading_level": 3
+  },
+  "comfortable 2 gp per day": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Comfortable (2 GP per Day)",
+    "line": 1964,
+    "heading_level": 3
+  },
+  "wealthy 4 gp per day": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Wealthy (4 GP per Day)",
+    "line": 1968,
+    "heading_level": 3
+  },
+  "aristocratic 10 gp per day": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Aristocratic (10 GP per Day)",
+    "line": 1972,
+    "heading_level": 3
+  },
+  "identifying a magic item": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Identifying a Magic Item",
+    "line": 2141,
+    "heading_level": 3
+  },
+  "attunement": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Attunement",
+    "line": 2151,
+    "heading_level": 3
+  },
+  "wearing and wielding items": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Wearing and Wielding Items",
+    "line": 2168,
+    "heading_level": 3
+  },
+  "raw materials": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Raw Materials",
+    "line": 2192,
+    "heading_level": 3
+  },
+  "time": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Time",
+    "line": 2196,
+    "heading_level": 3
+  },
+  "time and cost": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Time and Cost",
+    "line": 2212,
+    "heading_level": 3
+  },
+  "prerequisites for the scribe": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Prerequisites for the Scribe",
+    "line": 2216,
+    "heading_level": 3
+  },
+  "cantrips": {
+    "type": "item",
+    "file": "equipment.md",
+    "title": "Cantrips",
+    "line": 2220,
+    "heading_level": 3
+  },
+  "ability check": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Ability Check",
+    "line": 151,
+    "heading_level": 4
+  },
+  "ability score and modifier": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Ability Score and Modifier",
+    "line": 155,
+    "heading_level": 4
+  },
+  "action": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Action",
+    "line": 159,
+    "heading_level": 4
+  },
+  "advantage": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Advantage",
+    "line": 186,
+    "heading_level": 4
+  },
+  "adventure": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Adventure",
+    "line": 190,
+    "heading_level": 4
+  },
+  "ally": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Ally",
+    "line": 198,
+    "heading_level": 4
+  },
+  "area of effect": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Area of Effect",
+    "line": 202,
+    "heading_level": 4
+  },
+  "armor class": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Armor Class",
+    "line": 225,
+    "heading_level": 4
+  },
+  "attack": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Attack [Action]",
+    "line": 235,
+    "heading_level": 4
+  },
+  "attack roll": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Attack Roll",
+    "line": 243,
+    "heading_level": 4
+  },
+  "attitude": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Attitude",
+    "line": 247,
+    "heading_level": 4
+  },
+  "blinded": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Blinded [Condition]",
+    "line": 255,
+    "heading_level": 4
+  },
+  "blindsight": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Blindsight",
+    "line": 263,
+    "heading_level": 4
+  },
+  "bloodied": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Bloodied",
+    "line": 267,
+    "heading_level": 4
+  },
+  "bonus action": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Bonus Action",
+    "line": 271,
+    "heading_level": 4
+  },
+  "breaking objects": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Breaking Objects",
+    "line": 275,
+    "heading_level": 4
+  },
+  "bright light": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Bright Light",
+    "line": 361,
+    "heading_level": 4
+  },
+  "burning": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Burning [Hazard]",
+    "line": 365,
+    "heading_level": 4
+  },
+  "burrow speed": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Burrow Speed",
+    "line": 369,
+    "heading_level": 4
+  },
+  "campaign": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Campaign",
+    "line": 373,
+    "heading_level": 4
+  },
+  "cantrip": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Cantrip",
+    "line": 377,
+    "heading_level": 4
+  },
+  "carrying capacity": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Carrying Capacity",
+    "line": 381,
+    "heading_level": 4
+  },
+  "challenge rating": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Challenge Rating",
+    "line": 426,
+    "heading_level": 4
+  },
+  "character sheet": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Character Sheet",
+    "line": 430,
+    "heading_level": 4
+  },
+  "charmed": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Charmed [Condition]",
+    "line": 434,
+    "heading_level": 4
+  },
+  "climbing": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Climbing",
+    "line": 442,
+    "heading_level": 4
+  },
+  "climb speed": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Climb Speed",
+    "line": 447,
+    "heading_level": 4
+  },
+  "concentration": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Concentration",
+    "line": 451,
+    "heading_level": 4
+  },
+  "condition": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Condition",
+    "line": 461,
+    "heading_level": 4
+  },
+  "cone": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Cone [Area of Effect]",
+    "line": 497,
+    "heading_level": 4
+  },
+  "cover": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Cover",
+    "line": 503,
+    "heading_level": 4
+  },
+  "crawling": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Crawling",
+    "line": 507,
+    "heading_level": 4
+  },
+  "creature": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Creature",
+    "line": 511,
+    "heading_level": 4
+  },
+  "creature type": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Creature Type",
+    "line": 515,
+    "heading_level": 4
+  },
+  "critical hit": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Critical Hit",
+    "line": 551,
+    "heading_level": 4
+  },
+  "cube": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Cube [Area of Effect]",
+    "line": 555,
+    "heading_level": 4
+  },
+  "curses": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Curses",
+    "line": 561,
+    "heading_level": 4
+  },
+  "cylinder": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Cylinder [Area of Effect]",
+    "line": 565,
+    "heading_level": 4
+  },
+  "d20 test": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "D20 Test",
+    "line": 571,
+    "heading_level": 4
+  },
+  "damage": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Damage",
+    "line": 575,
+    "heading_level": 4
+  },
+  "damage roll": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Damage Roll",
+    "line": 579,
+    "heading_level": 4
+  },
+  "damage threshold": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Damage Threshold",
+    "line": 583,
+    "heading_level": 4
+  },
+  "damage types": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Damage Types",
+    "line": 587,
+    "heading_level": 4
+  },
+  "dash": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Dash [Action]",
+    "line": 664,
+    "heading_level": 4
+  },
+  "dead": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Dead",
+    "line": 670,
+    "heading_level": 4
+  },
+  "deafened": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Deafened [Condition]",
+    "line": 676,
+    "heading_level": 4
+  },
+  "death saving throw": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Death Saving Throw",
+    "line": 682,
+    "heading_level": 4
+  },
+  "dehydration": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Dehydration [Hazard]",
+    "line": 686,
+    "heading_level": 4
+  },
+  "difficult terrain": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Difficult Terrain",
+    "line": 723,
+    "heading_level": 4
+  },
+  "difficulty class": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Difficulty Class",
+    "line": 736,
+    "heading_level": 4
+  },
+  "dim light": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Dim Light",
+    "line": 740,
+    "heading_level": 4
+  },
+  "disadvantage": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Disadvantage",
+    "line": 744,
+    "heading_level": 4
+  },
+  "disengage": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Disengage [Action]",
+    "line": 748,
+    "heading_level": 4
+  },
+  "dodge": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Dodge [Action]",
+    "line": 752,
+    "heading_level": 4
+  },
+  "emanation": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Emanation [Area of Effect]",
+    "line": 758,
+    "heading_level": 4
+  },
+  "encounter": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Encounter",
+    "line": 766,
+    "heading_level": 4
+  },
+  "enemy": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Enemy",
+    "line": 770,
+    "heading_level": 4
+  },
+  "exhaustion": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Exhaustion [Condition]",
+    "line": 774,
+    "heading_level": 4
+  },
+  "experience points": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Experience Points",
+    "line": 786,
+    "heading_level": 4
+  },
+  "expertise": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Expertise",
+    "line": 790,
+    "heading_level": 4
+  },
+  "falling": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Falling [Hazard]",
+    "line": 798,
+    "heading_level": 4
+  },
+  "flying": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Flying",
+    "line": 804,
+    "heading_level": 4
+  },
+  "fly speed": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Fly Speed",
+    "line": 808,
+    "heading_level": 4
+  },
+  "friendly": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Friendly [Attitude]",
+    "line": 812,
+    "heading_level": 4
+  },
+  "frightened": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Frightened [Condition]",
+    "line": 816,
+    "heading_level": 4
+  },
+  "grappled": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Grappled [Condition]",
+    "line": 824,
+    "heading_level": 4
+  },
+  "grappling": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Grappling",
+    "line": 834,
+    "heading_level": 4
+  },
+  "hazard": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Hazard",
+    "line": 844,
+    "heading_level": 4
+  },
+  "healing": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Healing",
+    "line": 848,
+    "heading_level": 4
+  },
+  "heavily obscured": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Heavily Obscured",
+    "line": 852,
+    "heading_level": 4
+  },
+  "help": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Help [Action]",
+    "line": 856,
+    "heading_level": 4
+  },
+  "heroic inspiration": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Heroic Inspiration",
+    "line": 865,
+    "heading_level": 4
+  },
+  "hide": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Hide [Action]",
+    "line": 871,
+    "heading_level": 4
+  },
+  "high jump": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "High Jump",
+    "line": 879,
+    "heading_level": 4
+  },
+  "hit point dice": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Hit Point Dice",
+    "line": 885,
+    "heading_level": 4
+  },
+  "hit points": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Hit Points",
+    "line": 889,
+    "heading_level": 4
+  },
+  "hostile": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Hostile [Attitude]",
+    "line": 893,
+    "heading_level": 4
+  },
+  "hover": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Hover",
+    "line": 897,
+    "heading_level": 4
+  },
+  "illusions": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Illusions",
+    "line": 901,
+    "heading_level": 4
+  },
+  "immunity": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Immunity",
+    "line": 907,
+    "heading_level": 4
+  },
+  "improvised weapons": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Improvised Weapons",
+    "line": 911,
+    "heading_level": 4
+  },
+  "incapacitated": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Incapacitated [Condition]",
+    "line": 923,
+    "heading_level": 4
+  },
+  "indifferent": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Indifferent [Attitude]",
+    "line": 935,
+    "heading_level": 4
+  },
+  "influence": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Influence [Action]",
+    "line": 939,
+    "heading_level": 4
+  },
+  "initiative": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Initiative",
+    "line": 982,
+    "heading_level": 4
+  },
+  "invisible": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Invisible [Condition]",
+    "line": 988,
+    "heading_level": 4
+  },
+  "jumping": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Jumping",
+    "line": 998,
+    "heading_level": 4
+  },
+  "knocking out a creature": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Knocking Out a Creature",
+    "line": 1002,
+    "heading_level": 4
+  },
+  "lightly obscured": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Lightly Obscured",
+    "line": 1008,
+    "heading_level": 4
+  },
+  "line": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Line [Area of Effect]",
+    "line": 1012,
+    "heading_level": 4
+  },
+  "long jump": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Long Jump",
+    "line": 1018,
+    "heading_level": 4
+  },
+  "long rest": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Long Rest",
+    "line": 1027,
+    "heading_level": 4
+  },
+  "magic": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Magic [Action]",
+    "line": 1054,
+    "heading_level": 4
+  },
+  "magical effect": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Magical Effect",
+    "line": 1060,
+    "heading_level": 4
+  },
+  "malnutrition": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Malnutrition [Hazard]",
+    "line": 1064,
+    "heading_level": 4
+  },
+  "monster": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Monster",
+    "line": 1103,
+    "heading_level": 4
+  },
+  "nonplayer character": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Nonplayer Character",
+    "line": 1107,
+    "heading_level": 4
+  },
+  "object": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Object",
+    "line": 1111,
+    "heading_level": 4
+  },
+  "occupied space": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Occupied Space",
+    "line": 1115,
+    "heading_level": 4
+  },
+  "opportunity attacks": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Opportunity Attacks",
+    "line": 1119,
+    "heading_level": 4
+  },
+  "paralyzed": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Paralyzed [Condition]",
+    "line": 1123,
+    "heading_level": 4
+  },
+  "passive perception": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Passive Perception",
+    "line": 1137,
+    "heading_level": 4
+  },
+  "per day": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Per Day",
+    "line": 1143,
+    "heading_level": 4
+  },
+  "petrified": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Petrified [Condition]",
+    "line": 1147,
+    "heading_level": 4
+  },
+  "player character": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Player Character",
+    "line": 1165,
+    "heading_level": 4
+  },
+  "poisoned": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Poisoned [Condition]",
+    "line": 1169,
+    "heading_level": 4
+  },
+  "possession": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Possession",
+    "line": 1175,
+    "heading_level": 4
+  },
+  "proficiency": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Proficiency",
+    "line": 1179,
+    "heading_level": 4
+  },
+  "prone": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Prone [Condition]",
+    "line": 1183,
+    "heading_level": 4
+  },
+  "reach": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Reach",
+    "line": 1191,
+    "heading_level": 4
+  },
+  "reaction": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Reaction",
+    "line": 1195,
+    "heading_level": 4
+  },
+  "ready": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Ready [Action]",
+    "line": 1199,
+    "heading_level": 4
+  },
+  "restrained": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Restrained [Condition]",
+    "line": 1214,
+    "heading_level": 4
+  },
+  "ritual": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Ritual",
+    "line": 1224,
+    "heading_level": 4
+  },
+  "round down": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Round Down",
+    "line": 1228,
+    "heading_level": 4
+  },
+  "save": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Save",
+    "line": 1232,
+    "heading_level": 4
+  },
+  "saving throw": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Saving Throw",
+    "line": 1236,
+    "heading_level": 4
+  },
+  "search": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Search [Action]",
+    "line": 1240,
+    "heading_level": 4
+  },
+  "shape shifting": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Shape-Shifting",
+    "line": 1273,
+    "heading_level": 4
+  },
+  "short rest": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Short Rest",
+    "line": 1277,
+    "heading_level": 4
+  },
+  "simultaneous effects": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Simultaneous Effects",
+    "line": 1295,
+    "heading_level": 4
+  },
+  "size": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Size",
+    "line": 1299,
+    "heading_level": 4
+  },
+  "skill": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Skill",
+    "line": 1303,
+    "heading_level": 4
+  },
+  "speed": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Speed",
+    "line": 1307,
+    "heading_level": 4
+  },
+  "spell": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Spell",
+    "line": 1315,
+    "heading_level": 4
+  },
+  "spell attack": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Spell Attack",
+    "line": 1319,
+    "heading_level": 4
+  },
+  "spellcasting focus": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Spellcasting Focus",
+    "line": 1323,
+    "heading_level": 4
+  },
+  "sphere": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Sphere [Area of Effect]",
+    "line": 1327,
+    "heading_level": 4
+  },
+  "stable": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Stable",
+    "line": 1333,
+    "heading_level": 4
+  },
+  "stat block": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Stat Block",
+    "line": 1337,
+    "heading_level": 4
+  },
+  "study": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Study [Action]",
+    "line": 1380,
+    "heading_level": 4
+  },
+  "stunned": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Stunned [Condition]",
+    "line": 1419,
+    "heading_level": 4
+  },
+  "suffocation": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Suffocation [Hazard]",
+    "line": 1429,
+    "heading_level": 4
+  },
+  "surprise": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Surprise",
+    "line": 1433,
+    "heading_level": 4
+  },
+  "swimming": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Swimming",
+    "line": 1437,
+    "heading_level": 4
+  },
+  "target": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Target",
+    "line": 1445,
+    "heading_level": 4
+  },
+  "telepathy": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Telepathy",
+    "line": 1449,
+    "heading_level": 4
+  },
+  "teleportation": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Teleportation",
+    "line": 1457,
+    "heading_level": 4
+  },
+  "temporary hit points": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Temporary Hit Points",
+    "line": 1467,
+    "heading_level": 4
+  },
+  "tremorsense": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Tremorsense",
+    "line": 1471,
+    "heading_level": 4
+  },
+  "truesight": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Truesight",
+    "line": 1477,
+    "heading_level": 4
+  },
+  "unarmed strike": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Unarmed Strike",
+    "line": 1491,
+    "heading_level": 4
+  },
+  "unconscious": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Unconscious [Condition]",
+    "line": 1503,
+    "heading_level": 4
+  },
+  "unoccupied space": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Unoccupied Space",
+    "line": 1519,
+    "heading_level": 4
+  },
+  "utilize": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Utilize [Action]",
+    "line": 1523,
+    "heading_level": 4
+  },
+  "vulnerability": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Vulnerability",
+    "line": 1527,
+    "heading_level": 4
+  },
+  "weapon": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Weapon",
+    "line": 1531,
+    "heading_level": 4
+  },
+  "weapon attack": {
+    "type": "condition",
+    "file": "rules-glossary.md",
+    "title": "Weapon Attack",
+    "line": 1535,
+    "heading_level": 4
+  },
+  "rhythm of play": {
+    "type": "rule",
+    "file": "playing-the-game.md",
+    "title": "Rhythm of Play",
+    "line": 3,
+    "heading_level": 2
+  },
+  "the six abilities": {
+    "type": "rule",
+    "file": "playing-the-game.md",
+    "title": "The Six Abilities",
+    "line": 15,
+    "heading_level": 2
+  },
+  "d20 tests": {
+    "type": "rule",
+    "file": "playing-the-game.md",
+    "title": "D20 Tests",
+    "line": 178,
+    "heading_level": 2
+  },
+  "social interaction": {
+    "type": "rule",
+    "file": "playing-the-game.md",
+    "title": "Social Interaction",
+    "line": 699,
+    "heading_level": 2
+  },
+  "exploration": {
+    "type": "rule",
+    "file": "playing-the-game.md",
+    "title": "Exploration",
+    "line": 726,
+    "heading_level": 2
+  },
+  "combat": {
+    "type": "rule",
+    "file": "playing-the-game.md",
+    "title": "Combat",
+    "line": 871,
+    "heading_level": 2
+  },
+  "damage and healing": {
+    "type": "rule",
+    "file": "playing-the-game.md",
+    "title": "Damage and Healing",
+    "line": 1138,
+    "heading_level": 2
+  },
+  "travel pace": {
+    "type": "rule",
+    "file": "gameplay-toolbox.md",
+    "title": "Travel Pace",
+    "line": 3,
+    "heading_level": 2
+  },
+  "creating a background": {
+    "type": "rule",
+    "file": "gameplay-toolbox.md",
+    "title": "Creating a Background",
+    "line": 142,
+    "heading_level": 2
+  },
+  "curses and magical contagions": {
+    "type": "rule",
+    "file": "gameplay-toolbox.md",
+    "title": "Curses and Magical Contagions",
+    "line": 173,
+    "heading_level": 2
+  },
+  "environmental effects": {
+    "type": "rule",
+    "file": "gameplay-toolbox.md",
+    "title": "Environmental Effects",
+    "line": 265,
+    "heading_level": 2
+  },
+  "fear and mental stress": {
+    "type": "rule",
+    "file": "gameplay-toolbox.md",
+    "title": "Fear and Mental Stress",
+    "line": 307,
+    "heading_level": 2
+  },
+  "poison": {
+    "type": "rule",
+    "file": "gameplay-toolbox.md",
+    "title": "Poison",
+    "line": 395,
+    "heading_level": 2
+  },
+  "traps": {
+    "type": "rule",
+    "file": "gameplay-toolbox.md",
+    "title": "Traps",
+    "line": 506,
+    "heading_level": 2
+  },
+  "combat encounters": {
+    "type": "rule",
+    "file": "gameplay-toolbox.md",
+    "title": "Combat Encounters",
+    "line": 798,
+    "heading_level": 2
+  },
+  "troubleshooting": {
+    "type": "rule",
+    "file": "gameplay-toolbox.md",
+    "title": "Troubleshooting",
+    "line": 981,
+    "heading_level": 2
+  },
+  "barbarian": {
+    "type": "class",
+    "file": "classes.md",
+    "title": "Barbarian",
+    "line": 3,
+    "heading_level": 2
+  },
+  "bard": {
+    "type": "class",
+    "file": "classes.md",
+    "title": "Bard",
+    "line": 373,
+    "heading_level": 2
+  },
+  "cleric": {
+    "type": "class",
+    "file": "classes.md",
+    "title": "Cleric",
+    "line": 1747,
+    "heading_level": 2
+  },
+  "fighter": {
+    "type": "class",
+    "file": "classes.md",
+    "title": "Fighter",
+    "line": 4579,
+    "heading_level": 2
+  },
+  "monk": {
+    "type": "class",
+    "file": "classes.md",
+    "title": "Monk",
+    "line": 4896,
+    "heading_level": 2
+  },
+  "paladin": {
+    "type": "class",
+    "file": "classes.md",
+    "title": "Paladin",
+    "line": 5290,
+    "heading_level": 2
+  },
+  "ranger": {
+    "type": "class",
+    "file": "classes.md",
+    "title": "Ranger",
+    "line": 6069,
+    "heading_level": 2
+  },
+  "rogue": {
+    "type": "class",
+    "file": "classes.md",
+    "title": "Rogue",
+    "line": 6841,
+    "heading_level": 2
+  },
+  "sorcerer": {
+    "type": "class",
+    "file": "classes.md",
+    "title": "Sorcerer",
+    "line": 7171,
+    "heading_level": 2
+  },
+  "warlock": {
+    "type": "class",
+    "file": "classes.md",
+    "title": "Warlock",
+    "line": 8690,
+    "heading_level": 2
+  },
+  "wizard": {
+    "type": "class",
+    "file": "classes.md",
+    "title": "Wizard",
+    "line": 9798,
+    "heading_level": 2
+  },
+  "parts of a feat": {
+    "type": "feat",
+    "file": "feats.md",
+    "title": "Parts of a Feat",
+    "line": 7,
+    "heading_level": 3
+  },
+  "origin feats": {
+    "type": "feat",
+    "file": "feats.md",
+    "title": "Origin Feats",
+    "line": 19,
+    "heading_level": 3
+  },
+  "general feats": {
+    "type": "feat",
+    "file": "feats.md",
+    "title": "General Feats",
+    "line": 59,
+    "heading_level": 3
+  },
+  "fighting style feats": {
+    "type": "feat",
+    "file": "feats.md",
+    "title": "Fighting Style Feats",
+    "line": 83,
+    "heading_level": 3
+  },
+  "epic boon feats": {
+    "type": "feat",
+    "file": "feats.md",
+    "title": "Epic Boon Feats",
+    "line": 109,
+    "heading_level": 3
+  },
+  "parts of a background": {
+    "type": "origin",
+    "file": "character-origins.md",
+    "title": "Parts of a Background",
+    "line": 7,
+    "heading_level": 3
+  },
+  "background descriptions": {
+    "type": "origin",
+    "file": "character-origins.md",
+    "title": "Background Descriptions",
+    "line": 31,
+    "heading_level": 3
+  },
+  "parts of a species": {
+    "type": "origin",
+    "file": "character-origins.md",
+    "title": "Parts of a Species",
+    "line": 75,
+    "heading_level": 3
+  },
+  "species descriptions": {
+    "type": "origin",
+    "file": "character-origins.md",
+    "title": "Species Descriptions",
+    "line": 95,
+    "heading_level": 3
+  }
+}
