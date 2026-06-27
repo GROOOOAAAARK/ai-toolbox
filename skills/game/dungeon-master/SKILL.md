@@ -41,6 +41,7 @@ Pick output template:
 | Full module (1–3 sessions) | [one-shot-template.md](playbooks/one-shot-template.md) |
 | Single scene / fight / NPC | [encounter-template.md](playbooks/encounter-template.md) |
 | Multi-session plot + locations | [campaign-arc-template.md](playbooks/campaign-arc-template.md) |
+| **dnd-sol solo JSON** (1 player, choice graph) | [dnd-sol-scenario-plan.md](playbooks/dnd-sol-scenario-plan.md) — plan; playbook TBD |
 
 Follow [authoring-workflow.md](playbooks/authoring-workflow.md) end-to-end.
 
