@@ -4,7 +4,7 @@ description: >
   Use this skill when asked for guidance on reviewing a pull request or merge request.
   Fetches PR/MR details and ticket context, analyses the changes against the codebase,
   and produces a structured markdown review guide with diagrams, a recommended file review
-  order, and attention points.
+  order, requirements coverage, scope notes, and risk-classified attention-point cards.
 ---
 
 # PR / MR Review Guide
@@ -89,15 +89,34 @@ With the diff, file list, commit messages, PR/MR description, and ticket context
 1. **Classify each changed file** by its architectural role: model/entity, port/interface, adapter/implementation, use case/service, API endpoint, CLI command, configuration, migration, test, documentation.
 2. **Map dependency chains** between changed files — which files depend on which, and in what direction.
 3. **Identify new flows** introduced by the changes: new endpoints, new event handlers, new CLI commands, new background jobs, new conditional branches.
-4. **Detect risky changes**:
+4. **Detect risky changes** and classify each concern by subject and severity (🔴 Critical / 🟡 Major / 🟢 Minor / ⚪ Suggestion):
+
+   | Subject | What to flag |
+   |---------|-------------|
+   | **Security** | auth, injection, secrets, permissions |
+   | **Correctness** | logic bugs, edge cases, error paths |
+   | **Performance** | hot paths, N+1, unbounded growth |
+   | **Reliability** | retries, timeouts, idempotency, races |
+   | **Data** | migrations, schema, backward compat |
+   | **Contracts** | public API, breaking changes, shared interfaces |
+   | **Testing** | missing coverage, brittle/misleading tests |
+   | **Architecture** | layering violations, blast radius |
+   | **Observability** | logging, metrics, tracing gaps |
+   | **Scope** | ticket mismatch, scope creep |
+
+   Common triggers across subjects:
    - Deleted or renamed public interfaces
    - Changes to security-sensitive code (auth, permissions, encryption, input validation)
    - Database migrations or schema changes
    - Modifications to shared utilities or base classes with wide blast radius
    - Changed error handling or retry logic
+
 5. **Cross-reference with ticket requirements** to spot:
    - Missing requirements that are not addressed by any change
+   - Partially addressed requirements
    - Scope creep — changes that go beyond what the ticket asks for
+
+6. **Build Requirements Coverage and Scope Notes** from the cross-reference in step 5 — one table row per ticket requirement; one scope card per out-of-ticket change.
 
 ---
 
@@ -135,14 +154,87 @@ Use this exact structure:
 <6. Tests>
 <7. Configuration and infrastructure>
 
+## Requirements Coverage
+
+<One row per ticket requirement. Omit this section if no ticket context was provided.>
+
+| Requirement | Status | Files |
+|-------------|--------|-------|
+| <from ticket> | ✅ Covered / ❌ Missing / ⚠️ Partial | `path` or — |
+
+## Scope Notes
+
+<Omit this entire section if no scope creep detected. Use blockquote cards — one per out-of-ticket change.>
+
+> **🟡 Scope · Out of ticket**
+> - **File:** `utils/format.ts`
+> - **Why:** Refactor not mentioned in ticket — may be pre-existing cleanup or scope creep
+> - **Check:** Ask author intent before deep review
+>
+> - [ ] Acknowledged
+
 ## Attention Points
 
-<Bulleted list of items the reviewer should scrutinise. Each entry has a risk level, a file reference, and a description of the concern.>
+<Blockquote cards grouped by risk level, then subject. One concern = one card.>
 
-<Format:>
-<- **[Risk: High]** `path/to/file:L10-L25` — description>
-<- **[Risk: Medium]** `path/to/file:L42` — description>
-<- **[Risk: Low]** `path/to/file` — description>
+> 🔴 Critical — must verify before merge
+> 🟡 Major — should verify
+> 🟢 Minor — worth noting
+> ⚪ Suggestion — optional improvement
+
+### 🔴 Critical
+
+#### Security
+
+> **🔴 Critical · Security**
+> **Rate limit missing on login**
+>
+> - **File:** `auth/middleware.ts:L42-L58`
+> - **Why:** No rate limiting — brute-force vector on auth endpoint
+> - **Check:** Confirm rate-limit middleware runs before handler
+>
+> - [ ] Verified
+
+> **🔴 Critical · Data**
+> **Destructive migration without rollback**
+>
+> - **File:** `migrations/003_drop_column.sql`
+> - **Why:** Drops column with no down migration — data loss on rollback
+> - **Check:** Verify backup exists and deploy order is documented
+>
+> - [ ] Verified
+
+### 🟡 Major
+
+#### Correctness
+
+> **🟡 Major · Correctness**
+> **Off-by-one in pagination**
+>
+> - **File:** `api/users.ts:L88`
+> - **Why:** `page * limit` skips first result when page=0 coerced to 1
+> - **Check:** Trace pagination with page=0 and page=1 inputs
+>
+> - [ ] Verified
+
+### 🟢 Minor
+
+<Omit entire ### block if no items.>
+
+### ⚪ Suggestion
+
+<Omit entire ### block if no items.>
+
+<Attention Points rules:>
+<- Order risk blocks: 🔴 → 🟡 → 🟢 → ⚪>
+<- Within each risk block, order subjects alphabetically>
+<- Omit empty #### Subject headers and empty ### Risk headers>
+<- Within subject, sort cards by file path; blank line between cards>
+<- Title = actionable noun phrase (5–10 words), not a full sentence>
+<- Each card: header (emoji · subject), title, File/Why/Check fields, - [ ] Verified checkbox>
+<- If zero attention points total: "_No specific concerns identified — proceed with standard review._">
 ```
 
-After writing the file, tell the user the file has been created and give a brief oral summary of the review order and the highest-risk attention points.
+After writing the file, tell the user the file has been created and give a brief oral summary of: the review order, Requirements Coverage gaps (❌/⚠️), and 🔴 Critical count by subject.
+
+> For actual review findings after reading the code, use the `coding-review` skill.
