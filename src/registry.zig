@@ -4,6 +4,7 @@ pub const skills = [_][]const u8{
     "coding/planification",
     "coding/review",
     "coding/review-guide",
+    "coding/concise-pr",
     "product/qa",
     "product/roadmap",
     "product/feature-design",

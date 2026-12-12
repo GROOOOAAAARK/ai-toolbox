@@ -13,3 +13,4 @@ Skills that improve AI performance on software development tasks, from writing s
 | [`atomic-commits/`](./atomic-commits/) | Enforcing one-concern-per-commit splits when the user requests atomic commits |
 | [`commit-conventional/`](./commit-conventional/) | Writing Conventional Commits 1.0 messages when the user requests conventional commit format |
 | [`commit-emoji-message/`](./commit-emoji-message/) | Generating atomic commit messages with emojis selected from the zig-commit-emoji CLI |
+| [`concise-pr/`](./concise-pr/) | Writing short PR/MR descriptions and opening the PR with the repo's own template and honest testing checkboxes |
