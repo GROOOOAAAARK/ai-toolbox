@@ -61,6 +61,7 @@ Compatible with: **Claude Code**, **Claude.ai**, **Cursor**, and any platform su
 | Commit Emoji Message | [`skills/coding/commit-emoji-message/`](./skills/coding/commit-emoji-message/) | Generate atomic commit messages with emojis selected from the zig-commit-emoji CLI |
 | Commit Conventional | [`skills/coding/commit-conventional/`](./skills/coding/commit-conventional/) | Generate conventional commit messages following the Conventional Commits 1.0 specification |
 | Atomic Commits | [`skills/coding/atomic-commits/`](./skills/coding/atomic-commits/) | Enforce one-concern-per-commit splits when the user requests atomic commits |
+| Concise PR | [`skills/coding/concise-pr/`](./skills/coding/concise-pr/) | Write short PR/MR descriptions and open the PR using the repo's template, with honest testing checkboxes |
 | Coding Graph | [`skills/coding/graph/`](./skills/coding/graph/) | Run coding work as a graph of nodes with gates across multiple repos and subagents |
 | Coding Graph Implement | [`skills/coding/graph-implement/`](./skills/coding/graph-implement/) | Implementation subagent role for the coding graph |
 | Coding Graph Review: Spec | [`skills/coding/graph-review-spec/`](./skills/coding/graph-review-spec/) | Spec reviewer for the coding graph |
