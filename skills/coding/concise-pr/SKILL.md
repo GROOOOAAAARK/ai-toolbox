@@ -103,6 +103,7 @@ Mirror the repo (`gh pr list --limit 20 --json title`, `glab mr list`):
 - Recent titles carry issue keys → include the detected key
 - Recent titles are conventional (`feat: …`) → use that form
 - Otherwise: imperative summary, 72 characters max, no trailing period
+- **First letter lowercase** — `add JWT rotation for Stripe webhooks`, not `Add JWT rotation …`. In the title, capitals only for acronyms, proper nouns, company or trademark names, and surnames
 
 ### 6. Create or update
 
@@ -152,6 +153,8 @@ Hard caps — if a section is over, rewrite it, do not trim:
 
 Never write:
 
+- A capital first letter in the title: `add retry to webhook dispatch`, never `Add retry to webhook dispatch`
+- Capitalised words in the title beyond acronyms (`API`, `JWT`), proper nouns, company or trademark names (`Stripe`, `PostgreSQL`, `GitHub`), and surnames (`McDonald`)
 - "This PR …" openers, or a summary of the summary
 - File-by-file narration or a restated diff
 - Emoji, marketing adjectives ("robust", "seamless", "comprehensive")
