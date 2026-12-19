@@ -18,6 +18,18 @@ Each tool gets its own folder with a setup guide and a config template using `{{
 
 Compatible with: **Claude Desktop**, **Claude Code**, **Cursor**, **OpenCode**, and any client using the standard `mcpServers` format.
 
+| Tool | Folder | What it enables |
+|---|---|---|
+| Atlassian | [`mcp/atlassian/`](./mcp/atlassian/) | Jira issues, Confluence pages, sprints |
+| Blitzit | [`mcp/blitzit/`](./mcp/blitzit/) | Task and session management |
+| Docker | [`mcp/docker/`](./mcp/docker/) | Containers, images, volumes, compose |
+| GitHub | [`mcp/github/`](./mcp/github/) | Repos, issues, PRs, Actions |
+| Google | [`mcp/google/`](./mcp/google/) | Gmail, Drive, Calendar, Sheets |
+| Linear | [`mcp/linear/`](./mcp/linear/) | Issues, cycles, projects |
+| Postman | [`mcp/postman/`](./mcp/postman/) | Collections, environments, API requests |
+| Slack | [`mcp/slack/`](./mcp/slack/) | Channels, messages, threads |
+| TradingView | [`mcp/tradingview/`](./mcp/tradingview/) | Chart data, indicators, screener |
+
 ### How to use an MCP config
 
 ```bash
@@ -70,12 +82,35 @@ Compatible with: **Claude Code**, **Claude.ai**, **Cursor**, and any platform su
 | Review: Spec | [`skills/coding/review-spec/`](./skills/coding/review-spec/) | Spec reviewer for coding-graph |
 | Review: Security | [`skills/coding/review-security/`](./skills/coding/review-security/) | Security reviewer for coding-graph |
 | Review: Quality Lens | [`skills/coding/review-quality-lens/`](./skills/coding/review-quality-lens/) | Strict maintainability review (thermo-nuclear lens) |
+| Planification | [`skills/coding/planification/`](./skills/coding/planification/) | Produce structured technical plans before writing code |
+| Code Review | [`skills/coding/review/`](./skills/coding/review/) | Review code for correctness, security, and quality |
 | Review Guide | [`skills/coding/review-guide/`](./skills/coding/review-guide/) | Generate a structured PR/MR review guide with diagrams and optimal review order |
 | Coding Ship | [`skills/coding/ship/`](./skills/coding/ship/) | Finish a development branch: verify, integrate, clean up |
 | Concise PR | [`skills/coding/concise-pr/`](./skills/coding/concise-pr/) | Write short PR/MR descriptions and open the PR using the repo's template |
 | Atomic Commits | [`skills/coding/atomic-commits/`](./skills/coding/atomic-commits/) | Enforce one-concern-per-commit splits when the user requests atomic commits |
 | Commit Conventional | [`skills/coding/commit-conventional/`](./skills/coding/commit-conventional/) | Write Conventional Commits 1.0 messages |
 | Commit Emoji Message | [`skills/coding/commit-emoji-message/`](./skills/coding/commit-emoji-message/) | Generate atomic commit messages with emojis from the zig-commit-emoji CLI |
+
+
+### Product
+
+> [`skills/product/`](./skills/product/)
+
+| Skill | Folder | Purpose |
+|---|---|---|
+| QA | [`skills/product/qa/`](./skills/product/qa/) | Write test plans, acceptance criteria, and bug reports |
+| Roadmap | [`skills/product/roadmap/`](./skills/product/roadmap/) | Build and prioritize product roadmaps |
+| Feature Design | [`skills/product/feature-design/`](./skills/product/feature-design/) | Design features from user needs to full spec |
+
+### Game
+
+> [`skills/game/`](./skills/game/)
+
+| Skill | Folder | Purpose |
+|---|---|---|
+| Dungeon Master | [`skills/game/dungeon-master/`](./skills/game/dungeon-master/) | Author D&D 5e scenarios and encounters using SRD 5.2.1 lookups |
+
+---
 
 ## Souls
 
@@ -88,6 +123,134 @@ Compatible with: **Claude Code**, **Claude.ai**, **Cursor**, **OpenClaw**, and a
 | Soul | Folder | Purpose |
 |---|---|---|
 | Nutritionist | [`souls/nutritionist/`](./souls/nutritionist/) | Balanced meal plans with macro/micro nutrient safety |
+| D&D DM | [`souls/dnd-dm/`](./souls/dnd-dm/) | Live-session Dungeon Master for D&D 5e (SRD 5.2.1) |
+
+---
+
+## Repository Structure
+
+```
+ai-toolbox/
+├── mcp/                          # MCP server configurations
+│   ├── README.md                 # MCP usage guide
+│   └── <tool>/
+│       ├── README.md             # Setup instructions
+│       └── config.template.json  # Config template with placeholders
+│
+├── skills/                       # AI skills
+│   ├── global/
+│   │   ├── README.md
+│   │   ├── caveman/
+│   │   │   ├── README.md
+│   │   │   └── SKILL.md
+│   │   └── grill-me/
+│   │       ├── README.md
+│   │       └── SKILL.md
+│   ├── coding/
+│   │   ├── README.md
+│   │   ├── simple/
+│   │   │   ├── README.md
+│   │   │   └── SKILL.md
+│   │   ├── complex/
+│   │   │   ├── README.md
+│   │   │   └── SKILL.md
+│   │   ├── planification/
+│   │   │   ├── README.md
+│   │   │   └── SKILL.md
+│   │   ├── review/
+│   │   │   ├── README.md
+│   │   │   └── SKILL.md
+│   │   ├── review-guide/
+│   │   │   ├── README.md
+│   │   │   └── SKILL.md
+│   │   ├── commit-emoji-message/
+│   │   │   ├── README.md
+│   │   │   └── SKILL.md
+│   │   ├── graph/
+│   │   │   ├── README.md
+│   │   │   ├── SKILL.md
+│   │   │   ├── references/
+│   │   │   └── templates/
+│   │   ├── graph-implement/
+│   │   ├── graph-review-spec/
+│   │   ├── graph-review-security/
+│   │   └── graph-review-quality/
+│   └── product/
+│       ├── README.md
+│       ├── qa/
+│       │   ├── README.md
+│       │   └── SKILL.md
+│       ├── roadmap/
+│       │   ├── README.md
+│       │   └── SKILL.md
+│       └── feature-design/
+│           ├── README.md
+│           └── SKILL.md
+│   └── game/
+│       ├── README.md
+│       └── dungeon-master/
+│           ├── SKILL.md
+│           ├── README.md
+│           ├── playbooks/
+│           ├── guides/
+│           ├── reference/
+│           │   ├── manifest.yaml
+│           │   └── dnd-srd-5.2.1/    # git submodule
+│           ├── index/
+│           └── scripts/
+│
+└── souls/                        # Agent personas (OpenClaw-style)
+    ├── README.md                 # Souls usage guide
+    └── <agent>/
+        ├── README.md             # Setup instructions
+        ├── SOUL.md               # Persona, tone, values, boundaries
+        ├── IDENTITY.md           # Capabilities and limitations
+        └── SKILL.md              # Operational workflow and output format
+```
+
+---
+
+## Installer
+
+The CLI is a Zig binary (`ai-toolbox`). Releases publish archives for Linux, macOS, and Windows; install scripts download the matching asset from [GitHub Releases](https://github.com/GROOOOAAAARK/ai-toolbox/releases).
+
+**Linux / macOS** (default install dir: `$HOME/.local/bin`, override with `AI_TOOLBOX_INSTALL_DIR`):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/GROOOOAAAARK/ai-toolbox/trunk/installer/unix.sh | sh
+```
+
+Pin a release tag:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/GROOOOAAAARK/ai-toolbox/trunk/installer/unix.sh | sh -s -- v0.1.0
+# or
+AI_TOOLBOX_VERSION=v0.1.0 curl -fsSL https://raw.githubusercontent.com/GROOOOAAAARK/ai-toolbox/trunk/installer/unix.sh | sh
+```
+
+**Windows** (x86_64; default install dir: `%LOCALAPPDATA%\Programs\ai-toolbox\bin`):
+
+```powershell
+irm https://raw.githubusercontent.com/GROOOOAAAARK/ai-toolbox/trunk/installer/windows.ps1 | iex
+```
+
+Pin a version:
+
+```powershell
+$env:AI_TOOLBOX_VERSION = 'v0.1.0'
+irm https://raw.githubusercontent.com/GROOOOAAAARK/ai-toolbox/trunk/installer/windows.ps1 | iex
+```
+
+Override install dir with `$env:AI_TOOLBOX_INSTALL_DIR`. Set `$env:AI_TOOLBOX_SKIP_PATH = '1'` to skip updating the user `PATH`.
+
+**Build from source** (Zig 0.16+):
+
+```bash
+zig build -Doptimize=ReleaseSafe
+# zig-out/bin/ai-toolbox
+```
+
+Publishing binaries is automated when you push a tag matching `v*` (see [`.github/workflows/release.yml`](.github/workflows/release.yml)).
 
 ---
 
