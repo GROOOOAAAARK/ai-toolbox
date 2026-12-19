@@ -102,12 +102,12 @@ Follow this priority order. Explicit user preference always beats the default.
 2. **Otherwise default to an external directory, outside the repository:**
 
    ```bash
-   repo="$(basename "$(git rev-parse --show-toplevel)")"
    slug="$(echo "<BRANCH_NAME>" | tr '/' '-')"
-   worktree_path="$HOME/.worktrees/$repo/$slug"
+   repo="$(basename "$(git rev-parse --show-toplevel)")"
+   worktree_path="$HOME/.worktrees/$slug/$repo"
    ```
 
-   Keeping worktrees outside the repository means no `.gitignore` change is ever needed.
+   Worktrees live outside the repository, so no `.gitignore` change is ever needed. Grouping by `<slug>` first means one workspace can hold worktrees of several repositories side by side — for example `~/.worktrees/feat-auth/api` and `~/.worktrees/feat-auth/web` for the same feature across two repos.
 
 3. **Project-local `.worktrees/` or `worktrees/`** at the project root — use **only when the user explicitly asks for a project-local directory**. If both exist, `.worktrees` wins.
 
@@ -195,7 +195,7 @@ Ready to implement <feature-name>
 | No native tool | Git worktree fallback (Step 1b) |
 | Need a base ref | Ask the user; suggest remote default branch (`origin/trunk` fallback) |
 | Instructions declare a worktree dir | Use it as-is |
-| No declared dir | Default external `~/.worktrees/<repo>/<slug>` |
+| No declared dir | Default external `~/.worktrees/<slug>/<repo>` |
 | User explicitly wants project-local | Use `.worktrees/` (or `worktrees/`) |
 | Project-local dir not ignored | STOP and ask; never auto-edit or commit `.gitignore` |
 | Worktree HEAD != chosen base | Report `BASE MISMATCH`, ask; never merge/ff/reset unprompted |
@@ -203,7 +203,7 @@ Ready to implement <feature-name>
 | Permission error on create | Sandbox fallback, work in place |
 | Tests fail during baseline | Report failures + ask |
 | No package.json/Cargo.toml | Skip dependency install |
-| Plan touches multiple repos | Create a matching worktree in each repo, same branch name |
+| Plan touches multiple repos | Create a matching worktree in each repo, same branch name, under the same `<slug>` workspace |
 
 ## Common Rationalizations
 

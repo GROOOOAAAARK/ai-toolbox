@@ -2,7 +2,9 @@
 
 Skill for setting up an isolated git worktree before feature work, so changes never land on the wrong branch.
 
-It detects whether you are already in a linked worktree, prefers your platform's native worktree tool and falls back to `git worktree`, asks which base ref to build from, keeps worktrees **outside** the repository by default (`~/.worktrees/<repo>/<slug>`), and moves the working directory into the worktree so agents and terminals act on the isolated tree.
+It detects whether you are already in a linked worktree, prefers your platform's native worktree tool and falls back to `git worktree`, asks which base ref to build from, keeps worktrees **outside** the repository by default (`~/.worktrees/<slug>/<repo>`), and moves the working directory into the worktree so agents and terminals act on the isolated tree.
+
+Grouping by `<slug>` first means one workspace can hold worktrees of several repositories side by side — for example `~/.worktrees/feat-auth/api` and `~/.worktrees/feat-auth/web` for the same feature across two repos.
 
 ## When to Use
 
@@ -25,7 +27,7 @@ The upstream skill was a legitimate isolation guide, but two of its instructions
 
 | # | Upstream behavior | Fixed behavior |
 |---|---|---|
-| 1 | Defaulted to a project-local `.worktrees/`, and when the directory was not gitignored it **added the entry and committed it automatically** | Defaults to an **external** directory (`~/.worktrees/<repo>/<slug>`), so no ignore entry is needed. Project-local is used only when the user asks, and an unignored directory now **stops and asks** — never an auto-edit or auto-commit |
+| 1 | Defaulted to a project-local `.worktrees/`, and when the directory was not gitignored it **added the entry and committed it automatically** | Defaults to an **external** directory (`~/.worktrees/<slug>/<repo>`), so no ignore entry is needed. Project-local is used only when the user asks, and an unignored directory now **stops and asks** — never an auto-edit or auto-commit |
 | 2 | After a native tool created the worktree, it **auto-ran `git merge --ff-only <START_HEAD>`** to reconcile the base | **Asks the user which base ref to build from** (suggesting the remote default branch, `origin/trunk` fallback), and on any mismatch reports `BASE MISMATCH` and stops. It never merges, fast-forwards, resets, or rebases unprompted |
 | 3 | Left the session in the original checkout | **Moves the session/working directory into the worktree** (native move when available, otherwise `cd`), so agents, editors, and terminals act on the isolated tree |
 | 4 | No explicit guard against unrequested repository changes | Adds **consent rules**: no `commit` / `merge` / `rebase` / `reset` / fast-forward without explicit approval, and no copying of unpushed local state into a new worktree unless the user asks |
@@ -40,9 +42,9 @@ GIT_DIR=$(cd "$(git rev-parse --git-dir)" 2>/dev/null && pwd -P)
 GIT_COMMON=$(cd "$(git rev-parse --git-common-dir)" 2>/dev/null && pwd -P)
 
 # 2. Create from the ref the user chose (external path, no .gitignore change)
-repo="$(basename "$(git rev-parse --show-toplevel)")"
-git worktree add "$HOME/.worktrees/$repo/<slug>" -b "<branch>" "<base-ref>"
+#    <slug>/<repo> lets one workspace hold worktrees of several repos
+git worktree add "$HOME/.worktrees/<slug>/$(basename "$(git rev-parse --show-toplevel)")" -b "<branch>" "<base-ref>"
 
 # 3. Move into it, then set up and run baseline tests there
-cd "$HOME/.worktrees/$repo/<slug>"
+cd "$HOME/.worktrees/<slug>/$(basename "$(git rev-parse --show-toplevel)")"
 ```
