@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Print the top-level directory of the git working tree the SDD scripts use:
+# Print the top-level directory of the git working tree the graph scripts use:
 # the current directory's, exactly as git itself picks one. A caller that
 # means a different working tree says so with the scripts' -C DIR, which
 # they apply (cd) before calling this.
@@ -18,7 +18,7 @@
 # directory (where 'git init' would be the wrong fix) and a new project
 # that has no repository or commit yet.
 #
-# Single source of truth for which repository the SDD and executing-plans
+# Single source of truth for which repository the graph and graph-inline
 # scripts work in, so no two of them can disagree.
 #
 # Usage: graph-repo [--with-commit]
@@ -49,6 +49,6 @@ fi
 # a working tree the caller is inside (dubious ownership, git missing from
 # PATH, the cwd inside .git), the shared message alone would be wrong, and
 # git's line names the real fix.
-echo "SDD scripts must run from inside the git working tree you're executing in, with at least one commit (current directory: $PWD). If this is a new project, run 'git init' and make a first commit, then rerun." >&2
+echo "graph scripts must run from inside the git working tree you're executing in, with at least one commit (current directory: $PWD). If this is a new project, run 'git init' and make a first commit, then rerun." >&2
 echo "git said: ${said%%$'\n'*}" >&2
 exit 2
