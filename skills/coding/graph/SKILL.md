@@ -20,7 +20,7 @@ Read these before running the loop; they override the ported text where they dif
 3. **One-pass tri-review.** Per node, run spec, security, and quality reviewers **once**, in parallel, over the union diff of every touched repo. Never 3 reviewers per repo. The node passes only when all three return PASS and every repo's verify is green. See `task-reviewer-prompt.md`.
 4. **Implementers never commit.** They leave changes uncommitted. The controller commits at G3, after G1, via `coding-atomic-commits`, one commit set per repo.
 5. **Multi-repo.** One implementation agent per repo; a node touching N repos runs N agents. Review packages are built per repo and concatenated. Run git with `git -C <repo>`. See `references/multi-repo.md`.
-6. **Worktrees.** Use `coding-use-worktrees` (worktree per repo, Herdrmon root). The workspace root is `GRAPH_ROOT`, defaulting to the repo toplevel; set it to the session directory for multi-repo graphs so one ledger covers all repos.
+6. **Worktrees.** Use `use-worktrees` (worktree per repo, Herdrmon root). The workspace root is `GRAPH_ROOT`, defaulting to the repo toplevel; set it to the session directory for multi-repo graphs so one ledger covers all repos.
 7. **Ledger.** Two files under `.agent/graphs/<slug>/`: `GRAPH.md` (glanceable node table, acceptance, gate log) and `progress.md` (append-only log, first line names the plan). Templates: `templates/GRAPH.md`.
 
 **Narration:** between tool calls, narrate at most one short line — the
@@ -113,7 +113,7 @@ digraph process {
 ## Setup
 
 Ensure the work happens in an isolated workspace: use
-coding-use-worktrees to create one or verify the existing one.
+use-worktrees to create one or verify the existing one.
 Never start implementation on a main/master branch without your human
 partner's explicit consent.
 

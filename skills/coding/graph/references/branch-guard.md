@@ -6,7 +6,7 @@ at each node's G3 gate. Implementers do not commit.
 
 **Branch before your first edit.** Run `git branch --show-current`. If it
 prints `main` or `master`, create a branch for this plan before touching
-any file (a worktree via coding-use-worktrees, or at least
+any file (a worktree via use-worktrees, or at least
 `git switch -c <plan-file-basename>`), and make every commit there. This
 is not a stop: it needs no permission, so do it and keep going. Commit on
 main only when your human partner has said in so many words to work on

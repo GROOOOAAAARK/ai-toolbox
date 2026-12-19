@@ -111,13 +111,13 @@ digraph process {
 ## Setup
 
 Ensure the work happens in an isolated workspace: use
-coding-use-worktrees to create one or verify the existing one.
+use-worktrees to create one or verify the existing one.
 Never start implementation on a main/master branch without your human
 partner's explicit consent.
 
 **Branch before your first edit.** Run `git branch --show-current`. If it
 prints `main` or `master`, create a branch for this plan before touching
-any file (a worktree via coding-use-worktrees, or at least
+any file (a worktree via use-worktrees, or at least
 `git switch -c <plan-file-basename>`), and make every commit there. This
 is not a stop: it needs no permission, so do it and keep going. Commit on
 main only when your human partner has said in so many words to work on

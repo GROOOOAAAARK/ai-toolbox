@@ -18,7 +18,7 @@ Artifacts live at `<GRAPH_ROOT>/.agent/graphs/<slug>/`, outside any repo, so one
 
 ## Worktrees
 
-- Multi-repo → one worktree per repo, same branch name, via `coding-use-worktrees`.
+- Multi-repo → one worktree per repo, same branch name, via `use-worktrees`.
 - Single repo and ownership unclear → ask before creating one.
 
 ## Baselines
