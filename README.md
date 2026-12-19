@@ -62,6 +62,7 @@ Compatible with: **Claude Code**, **Claude.ai**, **Cursor**, and any platform su
 | Commit Conventional | [`skills/coding/commit-conventional/`](./skills/coding/commit-conventional/) | Generate conventional commit messages following the Conventional Commits 1.0 specification |
 | Atomic Commits | [`skills/coding/atomic-commits/`](./skills/coding/atomic-commits/) | Enforce one-concern-per-commit splits when the user requests atomic commits |
 | Concise PR | [`skills/coding/concise-pr/`](./skills/coding/concise-pr/) | Write short PR/MR descriptions and open the PR using the repo's template, with honest testing checkboxes |
+| Use Worktrees | [`skills/coding/use-worktrees/`](./skills/coding/use-worktrees/) | Set up an isolated git worktree before feature work, asking for the base ref and never changing the repo without consent |
 
 ## Souls
 
