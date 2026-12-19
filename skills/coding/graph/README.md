@@ -1,27 +1,7 @@
 # Coding Graph
 
-Run coding work as a graph of nodes with gates — the structure skill for multi-step, multi-repo, multi-agent delivery.
+Runs a plan as a graph of nodes with gates: fresh implementer per node per repo, one-pass tri-review over the union diff of all repos, spec drift routed back for human re-acceptance, commits after gates. Ported with local deltas (spec nodes/ADRs, tri-review, multi-repo, commit-after-gates).
 
-## What it does
+## Source
 
-- Keeps state in a gitignored ledger (`GRAPH.md`), not a framework.
-- Optional `spec` nodes record decisions as ADRs before implementation.
-- Dispatches one implementation subagent per repo; they never commit.
-- Runs a single one-pass tri-review (spec, security, quality) over all repos.
-- Commits only after gates pass, via `coding-atomic-commits`.
-
-## When to use
-
-- Work spans multiple steps, repos, or sessions
-- Implementation needs subagents and/or human checkpoints
-- A decision must be recorded before implementation
-
-## Layout
-
-- `SKILL.md` — structure, node cycle, gates, routing
-- `references/` — `gates.md`, `multi-repo.md`, `spec-node.md`
-- `templates/` — `GRAPH.md`, `brief.md`, `verdict.md`, `adr.md`
-
-## Sub-skills
-
-`coding-graph-implement`, `coding-graph-review-spec`, `coding-graph-review-security`, `coding-graph-review-quality`.
+Ported from [`obra/superpowers`](https://github.com/obra/superpowers) — `skills/subagent-driven-development` at `522986dabe61`, MIT. See `ATTRIBUTION.md`.

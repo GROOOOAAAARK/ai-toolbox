@@ -7,5 +7,5 @@
 - Scope: <repo-qualified paths you may touch; nothing else>
 - Verify: <exact command(s), run in the repo cwd>
 - Constraints: <interfaces, style, no new deps, ...>
-- Do not: commit, edit the graph or ledger, touch other repos
+- Do not: commit, edit the graph or ledgers, touch other repos
 - Stop and report if: scope boundary hit, ambiguity, spec/ADR wrong (`spec-drift`), verify fails twice locally

@@ -1,5 +1,8 @@
 # Graph: <task>
 
+- Plan: <docs/plans/YYYY-MM-DD-feature.md>
+- GRAPH_ROOT: <session dir>
+
 ## Acceptance
 1. <testable criterion>
 2. <testable criterion>

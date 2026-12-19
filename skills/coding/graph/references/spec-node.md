@@ -1,6 +1,6 @@
 # Spec nodes
 
-Optional. Add one when a decision blocks implementation.
+Optional. Add one when a decision blocks implementation: feasibility, options evaluation, an ADR.
 
 ## When to add
 
@@ -8,7 +8,7 @@ Optional. Add one when a decision blocks implementation.
 - Feasibility unknown
 - Cross-repo contract change
 - Costly or irreversible choice
-- The user asks
+- The human asks
 
 Do not add one for routine work.
 
@@ -22,11 +22,12 @@ An ADR at `docs/adrs/ADR-<nnnn>-<slug>.md`, from `templates/adr.md`. Number mono
 - Options: at least two, each backed by evidence, not opinion.
 - Recommendation: technically backed, tying criteria to evidence.
 - No implementation code in a spec node beyond a throwaway spike or stub.
+- Run `coding-brainstorm` first when the requirement itself is unsettled; the spec node decides, it does not elicit.
 
 ## Exit (G0s)
 
-1. `coding-graph-review-spec` returns PASS on decision quality (`references/decision-quality.md`).
-2. The human accepts the ADR. Status → `accepted`.
+1. `coding-review-spec` returns PASS on decision quality (`coding-review-spec/references/decision-quality.md`).
+2. A human accepts the ADR. Status → `accepted`.
 
 Only then may dependent impl nodes dispatch.
 
@@ -36,5 +37,5 @@ If implementation or verify proves the spec wrong:
 
 - Stop the impl node. Do not implement around it.
 - Return to the spec node; update the ADR (status → `proposed`).
-- The human re-accepts.
+- The human re-accepts (G2s).
 - Re-brief dependent nodes; log `spec-revision`. Their prior results are invalidated.

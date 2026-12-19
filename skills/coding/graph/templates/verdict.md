@@ -4,4 +4,4 @@ blockers:
 notes:
   - <non-blocking observation>
 evidence:
-  - <command> → <result>  |  commit <sha>
+  - <command> → <result>  |  <file:line>
