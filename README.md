@@ -57,16 +57,25 @@ Compatible with: **Claude Code**, **Claude.ai**, **Cursor**, and any platform su
 
 | Skill | Folder | Purpose |
 |---|---|---|
+| Simple Coding | [`skills/coding/simple/`](./skills/coding/simple/) | Write focused, single-responsibility code |
+| Complex Coding | [`skills/coding/complex/`](./skills/coding/complex/) | Implement multi-file features with architectural judgment |
+| Coding Plan | [`skills/coding/plan/`](./skills/coding/plan/) | Turn a spec into an implementation plan of bite-sized tasks |
+| Coding TDD | [`skills/coding/tdd/`](./skills/coding/tdd/) | Write the failing test first, then the minimal code (red-green-refactor) |
+| Coding Debug | [`skills/coding/debug/`](./skills/coding/debug/) | Find root cause before proposing any fix |
+| Coding Brainstorm | [`skills/coding/brainstorm/`](./skills/coding/brainstorm/) | Elicit what the user actually wants before building |
+| Coding Graph | [`skills/coding/graph/`](./skills/coding/graph/) | Run a plan as a graph of nodes with gates across repos and subagents |
+| Coding Graph Inline | [`skills/coding/graph-inline/`](./skills/coding/graph-inline/) | Execute a plan inline in one session, sharing the graph workspace |
+| Use Worktrees | [`skills/coding/use-worktrees/`](./skills/coding/use-worktrees/) | Ensure an isolated workspace via native tools or a git worktree |
+| Review | [`skills/coding/review/`](./skills/coding/review/) | Review code for correctness, security, and quality |
+| Review: Spec | [`skills/coding/review-spec/`](./skills/coding/review-spec/) | Spec reviewer for coding-graph |
+| Review: Security | [`skills/coding/review-security/`](./skills/coding/review-security/) | Security reviewer for coding-graph |
+| Review: Quality Lens | [`skills/coding/review-quality-lens/`](./skills/coding/review-quality-lens/) | Strict maintainability review (thermo-nuclear lens) |
 | Review Guide | [`skills/coding/review-guide/`](./skills/coding/review-guide/) | Generate a structured PR/MR review guide with diagrams and optimal review order |
-| Commit Emoji Message | [`skills/coding/commit-emoji-message/`](./skills/coding/commit-emoji-message/) | Generate atomic commit messages with emojis selected from the zig-commit-emoji CLI |
-| Commit Conventional | [`skills/coding/commit-conventional/`](./skills/coding/commit-conventional/) | Generate conventional commit messages following the Conventional Commits 1.0 specification |
+| Coding Ship | [`skills/coding/ship/`](./skills/coding/ship/) | Finish a development branch: verify, integrate, clean up |
+| Concise PR | [`skills/coding/concise-pr/`](./skills/coding/concise-pr/) | Write short PR/MR descriptions and open the PR using the repo's template |
 | Atomic Commits | [`skills/coding/atomic-commits/`](./skills/coding/atomic-commits/) | Enforce one-concern-per-commit splits when the user requests atomic commits |
-| Concise PR | [`skills/coding/concise-pr/`](./skills/coding/concise-pr/) | Write short PR/MR descriptions and open the PR using the repo's template, with honest testing checkboxes |
-| Coding Graph | [`skills/coding/graph/`](./skills/coding/graph/) | Run coding work as a graph of nodes with gates across multiple repos and subagents |
-| Coding Graph Implement | [`skills/coding/graph-implement/`](./skills/coding/graph-implement/) | Implementation subagent role for the coding graph |
-| Coding Graph Review: Spec | [`skills/coding/graph-review-spec/`](./skills/coding/graph-review-spec/) | Spec reviewer for the coding graph |
-| Coding Graph Review: Security | [`skills/coding/graph-review-security/`](./skills/coding/graph-review-security/) | Security reviewer for the coding graph |
-| Coding Graph Review: Quality | [`skills/coding/graph-review-quality/`](./skills/coding/graph-review-quality/) | Code-quality reviewer for the coding graph |
+| Commit Conventional | [`skills/coding/commit-conventional/`](./skills/coding/commit-conventional/) | Write Conventional Commits 1.0 messages |
+| Commit Emoji Message | [`skills/coding/commit-emoji-message/`](./skills/coding/commit-emoji-message/) | Generate atomic commit messages with emojis from the zig-commit-emoji CLI |
 
 ## Souls
 
