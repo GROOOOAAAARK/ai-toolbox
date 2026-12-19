@@ -146,31 +146,43 @@ Do not leave the session pointed at the original checkout. Agents, editors, and 
 
 ## Step 2: Project Setup
 
-Auto-detect and run appropriate setup **inside the worktree**:
+Detect the tooling the project **already uses** and use exactly that. Never substitute a different package manager or runner than the one the project has — a mismatched install rewrites the lockfile and breaks the build.
 
-```bash
-# Node.js
-if [ -f package.json ]; then npm install; fi
+**Detect from the lockfile / manifest, then confirm with the user before installing:**
 
-# Rust
-if [ -f Cargo.toml ]; then cargo build; fi
+| Ecosystem | Signal | Command |
+|---|---|---|
+| Node.js | `pnpm-lock.yaml` | `pnpm install` |
+| Node.js | `yarn.lock` | `yarn install` |
+| Node.js | `bun.lockb` or `bun.lock` | `bun install` |
+| Node.js | `deno.json` or `deno.jsonc` | `deno install` |
+| Node.js | `package-lock.json` | `npm ci` (fallback `npm install`) |
+| Python | `uv.lock` | `uv sync` |
+| Python | `poetry.lock` or `[tool.poetry]` in `pyproject.toml` | `poetry install` |
+| Python | `Pipfile` or `Pipfile.lock` | `pipenv install` |
+| Python | `pdm.lock` or `[tool.pdm]` in `pyproject.toml` | `pdm install` |
+| Python | `requirements.txt` | `pip install -r requirements.txt` |
+| Rust | `Cargo.toml` | `cargo build` |
+| Go | `go.mod` | `go mod download` |
 
-# Python
-if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-if [ -f poetry.lock ] || grep -q '\[tool\.poetry\]' pyproject.toml 2>/dev/null; then poetry install; fi
+**Confirm, don't guess.** State which manager you detected and from which file, then confirm with the user before running the install — always when:
 
-# Go
-if [ -f go.mod ]; then go mod download; fi
-```
+- Several signals are present (for example both `package-lock.json` and `yarn.lock`),
+- The manifest exists but no lockfile pins the manager (`package.json` with no lockfile, `pyproject.toml` with no manager section), or
+- Nothing in the table matches.
+
+When the signal is ambiguous or missing, **ask the user** which tool the project uses. Never fall back to a different manager than the project already uses. Run the command only for the ecosystem(s) the project actually has; skip the rest.
 
 ## Step 3: Verify Clean Baseline
 
-Run tests to ensure the workspace starts clean:
+Run the project's **own** test command — using the same manager detected in Step 2 — inside the worktree:
 
 ```bash
-# Use project-appropriate command
-npm test / cargo test / pytest / go test ./...
+# Use the manager the project uses, e.g.
+pnpm test / yarn test / bun test / npm test / cargo test / uv run pytest / poetry run pytest / go test ./...
 ```
+
+If the project defines no test command, say so instead of inventing one.
 
 **If tests fail:** Report failures, ask whether to proceed or investigate.
 
@@ -203,6 +215,7 @@ Ready to implement <feature-name>
 | Permission error on create | Sandbox fallback, work in place |
 | Tests fail during baseline | Report failures + ask |
 | No package.json/Cargo.toml | Skip dependency install |
+| Ambiguous package manager | Ask the user; never substitute a manager the project does not use |
 | Plan touches multiple repos | Create a matching worktree in each repo, same branch name, under the same `<slug>` workspace |
 
 ## Common Rationalizations
@@ -217,3 +230,4 @@ Ready to implement <feature-name>
 | "Adding the ignore entry and committing is faster" | That is an unprompted commit to the user's repository. Ask first; never commit it yourself. |
 | "I'll stay in the original checkout, it's close enough" | Later commands would mutate the wrong tree. Move the session/workdir into the worktree. |
 | "The workspace is fresh — baseline tests can wait" | A dirty baseline makes every later failure ambiguous. Run the tests now; proceeding past failures is your human partner's call. |
+| "`npm install` (or `pip install`) is close enough for any project" | A manager the project does not use rewrites the lockfile and breaks the build. Detect the project's manager from its lockfile and confirm it before installing. |

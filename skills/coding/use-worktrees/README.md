@@ -2,7 +2,7 @@
 
 Skill for setting up an isolated git worktree before feature work, so changes never land on the wrong branch.
 
-It detects whether you are already in a linked worktree, prefers your platform's native worktree tool and falls back to `git worktree`, asks which base ref to build from, keeps worktrees **outside** the repository by default (`~/.worktrees/<slug>/<repo>`), and moves the working directory into the worktree so agents and terminals act on the isolated tree.
+It detects whether you are already in a linked worktree, prefers your platform's native worktree tool and falls back to `git worktree`, asks which base ref to build from, keeps worktrees **outside** the repository by default (`~/.worktrees/<slug>/<repo>`), detects the project's own package manager before running setup, and moves the working directory into the worktree so agents and terminals act on the isolated tree.
 
 Grouping by `<slug>` first means one workspace can hold worktrees of several repositories side by side — for example `~/.worktrees/feat-auth/api` and `~/.worktrees/feat-auth/web` for the same feature across two repos.
 
@@ -23,7 +23,7 @@ Adapted from the **`using-git-worktrees`** skill in [`obra/superpowers`](https:/
 
 ## What was fixed
 
-The upstream skill was a legitimate isolation guide, but two of its instructions let the agent mutate the user's repository without consent, and it left the session in the original checkout. This version changes that:
+The upstream skill was a legitimate isolation guide, but several of its instructions had the agent mutate the user's repository without consent, guess the project's tooling, and leave the session in the original checkout. This version changes that:
 
 | # | Upstream behavior | Fixed behavior |
 |---|---|---|
@@ -31,8 +31,9 @@ The upstream skill was a legitimate isolation guide, but two of its instructions
 | 2 | After a native tool created the worktree, it **auto-ran `git merge --ff-only <START_HEAD>`** to reconcile the base | **Asks the user which base ref to build from** (suggesting the remote default branch, `origin/trunk` fallback), and on any mismatch reports `BASE MISMATCH` and stops. It never merges, fast-forwards, resets, or rebases unprompted |
 | 3 | Left the session in the original checkout | **Moves the session/working directory into the worktree** (native move when available, otherwise `cd`), so agents, editors, and terminals act on the isolated tree |
 | 4 | No explicit guard against unrequested repository changes | Adds **consent rules**: no `commit` / `merge` / `rebase` / `reset` / fast-forward without explicit approval, and no copying of unpushed local state into a new worktree unless the user asks |
+| 5 | Project setup blindly ran `npm install` / `pip install` / `poetry install` regardless of the project's actual tooling | **Detects the project's own package manager** from its lockfile (`pnpm` / `yarn` / `bun` / `deno` / `npm`, `uv` / `poetry` / `pipenv` / `pdm` / `pip`), **confirms it with the user**, and never substitutes a manager the project does not use. The baseline test command uses the same manager |
 
-Everything else — Step 0 isolation detection, the submodule guard, native-tool preference, project setup, and baseline tests — is kept from upstream.
+Everything else — Step 0 isolation detection, the submodule guard, and native-tool preference — is kept from upstream.
 
 ## Quick start
 
