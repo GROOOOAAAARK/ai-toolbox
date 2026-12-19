@@ -6,6 +6,7 @@ Several of these are ports of [`obra/superpowers`](https://github.com/obra/super
 
 ## Subskills
 
+
 | Folder | Purpose |
 |---|---|
 | [`simple/`](./simple/) | Focused, single-responsibility code tasks (functions, utilities, snippets) |
@@ -16,7 +17,7 @@ Several of these are ports of [`obra/superpowers`](https://github.com/obra/super
 | [`brainstorm/`](./brainstorm/) | Elicit what the user actually wants before building |
 | [`graph/`](./graph/) | Run a plan as a graph of nodes with gates across repos and subagents |
 | [`graph-inline/`](./graph-inline/) | Execute a plan inline in one session, sharing the graph workspace |
-| [`use-worktrees/`](./use-worktrees/) | Ensure an isolated workspace via native tools or a git worktree |
+| [`planification/`](./planification/) | Breaking down technical work into actionable plans before writing code |
 | [`review/`](./review/) | Reviewing code for correctness, security, performance, and maintainability |
 | [`review-spec/`](./review-spec/) | Spec reviewer for coding-graph |
 | [`review-security/`](./review-security/) | Security reviewer for coding-graph |
@@ -27,3 +28,4 @@ Several of these are ports of [`obra/superpowers`](https://github.com/obra/super
 | [`atomic-commits/`](./atomic-commits/) | Enforcing one-concern-per-commit splits when the user requests atomic commits |
 | [`commit-conventional/`](./commit-conventional/) | Writing Conventional Commits 1.0 messages when the user requests conventional commit format |
 | [`commit-emoji-message/`](./commit-emoji-message/) | Generating atomic commit messages with emojis selected from the zig-commit-emoji CLI |
+| [`use-worktrees/`](./use-worktrees/) | Ensure an isolated workspace via native tools or a git worktree |
