@@ -14,3 +14,4 @@ Skills that improve AI performance on software development tasks, from writing s
 | [`commit-conventional/`](./commit-conventional/) | Writing Conventional Commits 1.0 messages when the user requests conventional commit format |
 | [`commit-emoji-message/`](./commit-emoji-message/) | Generating atomic commit messages with emojis selected from the zig-commit-emoji CLI |
 | [`concise-pr/`](./concise-pr/) | Writing short PR/MR descriptions and opening the PR with the repo's own template and honest testing checkboxes |
+| [`use-worktrees/`](./use-worktrees/) | Setting up an isolated git worktree before feature work, with an explicit base ref and no unprompted repo changes |
