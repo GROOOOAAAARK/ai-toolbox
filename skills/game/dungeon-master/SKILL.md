@@ -87,3 +87,5 @@ Follow [authoring-workflow.md](playbooks/authoring-workflow.md) end-to-end.
 - [homebrew-policy.md](guides/homebrew-policy.md) — custom content rules
 - [dm-craft.md](guides/dm-craft.md) — hooks, pacing, player agency
 - Live DM persona: [souls/dnd-dm/](../../../souls/dnd-dm/)
+- Bestiary: https://5e.tools/bestiary.html
+

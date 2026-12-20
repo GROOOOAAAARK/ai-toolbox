@@ -82,6 +82,8 @@ interface AdventureStep {
   description: string;
   image?: string;
   actions: GameAction[];
+  is_winning_step?: bool;
+  is_death_step?: bool;
 }
 ```
 
